@@ -33,7 +33,7 @@ def main():
     for x,title,body in [(0.02,'PHYSICAL RESOURCE','Home / stored oil\nRoad / compute capacity'),(.36,'ENFORCEABLE CLAIM','Ownership / rental income\nDelivery / timed use'),(.70,'TOKEN RECORD','Holder and quantity\nLocation and maturity\nPerformance conditions')]:
         box(ax,x,.70,.28,.24,title,body)
     arrow(ax,(.30,.82),(.36,.82));arrow(ax,(.64,.82),(.70,.82))
-    for x,title,body,c in [(0.02,'PERFORMANCE CHECK','Custody and title\nMetering and capacity',TEAL),(.36,'SETTLEMENT','Eligibility and payment\nReconciliation of obligations',TEAL),(.70,'DELIVERY / REDEMPTION','Service or asset delivered\nClaim exercised / retired',TEAL)]:
+    for x,title,body,c in [(0.02,'PERFORMANCE CHECK','Custody and title\nMetering and capacity',TEAL),(.36,'SETTLEMENT','Eligibility and payment\nReconcile obligations',TEAL),(.70,'DELIVERY','Service or asset delivered\nClaim exercised / retired',TEAL)]:
         box(ax,x,.30,.28,.24,title,body,c)
     arrow(ax,(.84,.70),(.16,.54));arrow(ax,(.30,.42),(.36,.42));arrow(ax,(.64,.42),(.70,.42))
     ax.text(.5,.13,'Economic test: additional useful surplus versus a conventional digital system',ha='center',weight='bold',color=BLUE)
