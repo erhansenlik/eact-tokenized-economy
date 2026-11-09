@@ -1,0 +1,254 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,longtable,array,url}
+\usepackage[margin=25mm]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\graphicspath{{../figures/}}
+\title{Energy-anchored compute in a tokenized economy:\\continuous markets, artificial intelligence and the conditions for growth}
+\author{Erhan \c{S}enlik}
+\date{10 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Continuous trading and asset tokenization can extend market access and reduce some transaction costs. Their economic value depends on whether they generate useful exchange, preserve liquidity and lower the cost of producing services. This paper places an Energy-Anchored Compute Token (EACT) within that wider market structure. It combines documented market developments and empirical AI research with reproducible accounting scenarios. A move from a 6.5-hour weekday core session to continuous operation expands weekly availability by 5.17 times; the expansion is only 2.10 times relative to an existing 16-hour weekday session. Neither ratio predicts turnover. In an illustrative venue, a 35\% increase in total volume alongside lower fees raises revenue by 10.5\% but reduces annual operating profit from USD 60 million to USD 55.5 million. Under the same assumptions, preserving baseline profit requires 32.5\% additional existing-asset volume plus USD 100 billion of new-asset turnover. For compute services, a 30\% price reduction raises revenue by 19.5\% with demand elasticity 1.5 and unconstrained capacity, but reduces it by 16\% if capacity can expand by only 20\%. A separate task-cost model translates adoption into conditional output-level gains rather than permanent growth forecasts. EACT offers an auditable basis for compute billing and efficiency pass-through. Broader gains require enforceable asset claims, competitive access, adequate capacity and settlement arrangements that retain useful netting.
+\end{abstract}
+\noindent\textbf{Keywords:} tokenization; continuous trading; artificial intelligence; economic growth; energy accounting; market design.
+
+\section{Introduction}
+An economy can become easier to transact in without becoming proportionately richer. A security available overnight gives its holder an additional opportunity to trade. A fractional claim reduces the minimum investment required to participate. An AI service can complete a task with less labour or computing effort. These changes affect different constraints. Their economic consequences depend on who uses them, what they cost and which existing activities they replace.
+
+This paper examines their joint design. Its central proposal is an Energy-Anchored Compute Token, abbreviated EACT, that denominates a defined compute service in audited facility-level energy units. The proposal becomes more useful when viewed alongside continuous markets: firms could acquire compute entitlements, pay for metered usage and transfer permitted claims through a common transaction infrastructure. The energy unit makes one production input explicit. Service quality, delivery obligations and provider solvency remain separate contractual requirements.
+
+The argument for a liberal market economy is that clearer contracts and lower participation costs can support voluntary exchange and competition. That argument must also survive the possibility that tokenization strengthens dominant platforms, that continuous trading spreads scarce liquidity too thinly, or that cheaper AI increases total energy demand. Exchange revenue is therefore evaluated separately from producer profit, consumer benefits and aggregate output.
+
+The contribution is an integrated set of accounting conditions, together with a reproducible implementation. The paper does not claim to establish the priority of energy-denominated contracts or to identify a causal effect of tokenization on national income. It identifies quantities that would have to change for the proposed benefits to occur, illustrates their magnitude, and sets out an empirical design capable of testing them.
+
+\section{Evidence and analytical boundaries}
+\subsection{What has been observed}
+DTC announced the launch of its Tokenization Service on 28 October 2026. Its description covers tokenized representations of DTC-custodied securities, conversion between traditional and tokenized forms, and preservation of associated entitlements. This is evidence of an operational service within a defined institutional setting; it does not establish that every security or physical asset can trade continuously \citep{dtcc2026}.
+
+Nasdaq's October 2026 explanation schedules 23-hour weekday trading for 6 December 2026, with a one-hour daily pause for maintenance and processing. That date is after this paper's evidence cutoff. The scheduled change is distinguished throughout from an observed trading outcome. The documented pre-change extended session spans 4 a.m. to 8 p.m.; the core session remains 9:30 a.m. to 4 p.m. \citep{nasdaq2026}. A 23/5 schedule and a 24/7 schedule are different products.
+
+The 2024 T+1 after-action report supplies a useful observation about settlement reform. The NSCC clearing fund averaged USD 9.8 billion following the transition, compared with USD 12.8 billion over the preceding three months: a USD 3.0 billion reduction, reported as 23\%. Against the previous month's USD 12.2 billion, the reduction was USD 2.4 billion, or about 20\%. These are different comparison windows. The report does not attribute the change to tokenization \citep{dtcc2024}.
+
+The AI evidence also requires distinctions between units of observation. The archived 2023 working-paper version of \citet{brynjolfsson2023} studies 5,179 customer-support agents and reports an average 14\% improvement in issues resolved per hour. That result concerns a particular work setting. It is not a 14\% GDP estimate. The 2025 AI Index reports that the price of inference at a GPT-3.5-equivalent MMLU benchmark fell from USD 20 to USD 0.07 per million tokens between November 2022 and October 2024, a factor of approximately 286 \citep{stanford2025}. Benchmark equivalence does not establish identical performance on every task, and this historical ratio is not extrapolated forward.
+
+The IEA's 2026 assessment places global data-centre electricity consumption at about 485 TWh in 2025 and projects approximately 950 TWh in its 2030 central case. The latter is a scenario, and both quantities cover data centres more broadly than AI alone \citep{iea2026}. They motivate explicit capacity constraints; they do not determine the energy intensity of a specific model.
+
+\subsection{What is calculated}
+All numerical venue, demand and aggregate-output examples below are analyst-selected scenarios. No fitted elasticity or measured tokenization-induced volume increase is claimed. Dollar values are annual unless otherwise stated. Trading volume counts the economic transaction once, avoiding a second count for the buyer and seller. Fee rates are net effective rates after any rebates and are applied on that same basis. One basis point equals $10^{-4}$.
+
+The replication files separate source observations, assumptions and derived outputs. The new results depend on transparent arithmetic, not on proprietary order-flow data. The older energy-price panel in the project remains a supplementary scenario dataset. Its retrospectively selected model ranking and imputed electricity/network observations prevent it from serving as a contemporaneous causal test of market pricing.
+
+\section{Tokenizing asset claims and transaction functions}
+\subsection{A general representation with asset-specific obligations}
+The idea of tokenizing all assets is best formalized as an ambition to provide a common interface for transferable claims. An interface can specify ownership, transfer instructions and payment conditions across asset classes. The underlying rights still differ. A share carries an equity claim; a bond specifies contractual payments; a warehouse receipt refers to a stored commodity. A compute entitlement promises a service of a stated quality and delivery period. Merely issuing a token cannot create the underlying right or its economic value.
+
+The BIS/CPMI framework treats tokenization as a change in how assets and transactions are represented and coordinated on programmable platforms. Its discussion of atomic settlement also points to a trade-off: removing settlement exposure can increase liquidity requirements when netting is lost \citep{bis2024}. This paper uses that institutional framing without assuming that a distributed ledger is necessary for every function.
+
+\begin{table}[htbp]\centering\small
+\caption{Asset scope and the condition that remains outside the token itself.}
+\begin{tabular}{p{0.19\linewidth}p{0.32\linewidth}p{0.39\linewidth}}\toprule
+Claim & Potential transaction function & Necessary underlying condition \\\midrule
+Equity or debt & Fractional transfer; distributions; collateral delivery & Recognized holder record, servicing and enforceable cash-flow rights \\
+Funds and deposits & Payment or collateral movement & Redemption rules, liquidity and settlement-asset quality \\
+Property or commodities & Transfer of a defined beneficial interest & Title, custody, valuation and physical delivery arrangements \\
+Receivables and royalties & Assignment and automated payment & Verified obligation, priority and collection performance \\
+Compute services & Metered use; reservation; transfer of eligible capacity & Service quality, capacity, metering and provider performance \\\bottomrule
+\end{tabular}
+\end{table}
+
+Fractionalization changes the size of a claim, not the divisibility of the underlying machine, building or legal obligation. A hypothetical USD 1 million interest split into 100,000 units has a nominal unit value of USD 10. This arithmetic says nothing about how many buyers will appear, the spread they will face or the cost of redeeming the claim. The minimum economical transaction also depends on custody, servicing and enforcement costs.
+
+\subsection{Functional gains and measurement}
+The proposed infrastructure should be judged by completed tasks. Relevant outcomes include the time required to transfer collateral, the proportion of trades settling on schedule, the cost of processing a distribution, the minimum economical order and the time needed to switch provider. Smart-contract execution counts as useful automation only when the resulting payment or asset transfer is correct and final under the applicable arrangement.
+
+A continuously accessible system must specify what happens when the reference asset is not continuously redeemable. Property valuations and corporate records are not refreshed on every block. Issuers need procedures for corrections, disputes, corporate actions and lost access. The FSB's 2024 report identifies liquidity mismatch, interconnectedness and operational fragility among tokenization risks, while noting that several proposed benefits remain unproven \citep{fsb2024}. These constraints determine which functions can operate continuously and which require scheduled processing.
+
+\section{Continuous markets and the economics of time}
+A stylized week contains 168 hours. Five 6.5-hour core sessions provide 32.5 hours, so continuous availability is $168/32.5=5.169$ times that baseline. Relative to five 16-hour extended sessions, the ratio is $168/80=2.10$. Relative to a 23/5 schedule, it is $168/115=1.461$. These comparisons omit holidays and outages and should not be presented as exact annual availability measures.
+
+Let $V_0$ denote annual incumbent volume, $\alpha$ the off-hours intensity relative to the baseline hourly intensity, and $d$ the share of off-hours volume displaced from the old session. A simple decomposition is
+\begin{equation}
+V_1=V_0+(1-d)\alpha V_0\frac{H_1-H_0}{H_0}+A_n\tau_n,
+\label{eq:hours}
+\end{equation}
+where $A_n$ is genuinely additional accessible asset value and $\tau_n$ its annual turnover. This is an accounting scenario, not a demand estimate. At $\alpha=0.10$ and $d=0.75$, expansion from 32.5 to 168 weekly hours produces a net incumbent-volume increase of only 10.42\%. Holding those assumptions fixed but starting at 80 hours gives 2.75\%. Rewrapping an already traded asset contributes no new $A_n$ unless access to previously excluded holdings is demonstrated.
+
+Extended trading may improve the timing of execution for users in other time zones. It can also reduce depth within any particular hour. FINRA's extended-hours disclosure identifies lower liquidity, greater volatility, wider spreads and unlinked markets as risks \citep{finra2014}. Their magnitudes must be measured; additional opening hours alone cannot settle the balance.
+
+A useful implementation preserves opening and closing benchmarks while allowing additional execution windows. Maintenance, surveillance and customer support need explicit service commitments. A venue that advertises uninterrupted trading but cannot fund settlement on weekends supplies only part of the promised functionality.
+
+\section{Revenue, operating profit and liquidity}
+\subsection{A venue accounting model}
+Let $u$ be the net increase in existing-asset volume after displacement, $f$ the transaction fee, $b$ the annual custody/service fee on new assets, $v$ the variable processing cost and $F$ the fixed annual cost. Then
+\begin{align}
+V_1 &= V_0(1+u)+A_n\tau_n,\\
+R_1 &= f_1V_1+bA_n,\\
+\Pi_1 &= (f_1-v_1)V_1+bA_n-F_0-\Delta F.
+\label{eq:profit}
+\end{align}
+An increase in $R_1$ is compatible with a decrease in $\Pi_1$. Investors' capital gains and issuer proceeds are neither venue revenue nor venue operating profit. The latter also excludes financing costs and taxes in this exercise.
+
+The baseline assumes $V_0=$ USD 1 trillion, $f_0=1$ bp, $v_0=0.2$ bp and $F_0=$ USD 20 million. It yields USD 100 million revenue and USD 60 million operating profit. The service fee $b$ is 0.5 bp annually on newly accessible assets. These are round-number scale assumptions rather than estimates for a named exchange. The additional annual cost includes continuous operations and an annualized implementation allowance.
+
+\begin{table}[htbp]\centering\small
+\caption{Assumptions for annual venue scenarios. All inputs are illustrative.}
+\begin{tabular}{lrrrrr}\toprule
+Scenario & $u$ & $A_n$ (USD bn) & $\tau_n$ & $f_1$ (bp) & $\Delta F$ (USD m) \\\midrule
+Downside & 2\% & 10 & 0.5 & 0.7 & 15 \\
+Central & 25\% & 50 & 2.0 & 0.8 & 8 \\
+Expansion & 35\% & 100 & 2.0 & 0.9 & 6 \\\bottomrule
+\end{tabular}
+\end{table}
+\input{results_tables}
+
+The central case increases total annual volume by 35\%, because the 25\% incumbent-volume gain is accompanied by USD 100 billion of new-asset turnover. Revenue rises by 10.5\%, but operating profit falls by USD 4.5 million, or 7.5\%. The expansion case raises revenue by 44.5\% and operating profit by USD 27.5 million. The downside case illustrates the cost of fee compression without enough additional business. None is assigned a probability.
+
+Holding central-case fees, new assets and costs fixed, the condition for preserving baseline profit is
+\begin{equation}
+u_{\Pi}=\frac{\Pi_0+F_0+\Delta F-bA_n}{(f_1-v_1)V_0}-1-\frac{A_n\tau_n}{V_0}=0.325.
+\end{equation}
+This threshold requires $f_1>v_1$. Preserving revenue alone requires $u_R=0.11875$. The gap between 11.875\% and 32.5\% is economically significant: a platform can pass the revenue test while failing the operating-profit test. Figure~\ref{fig:profit} shows how the answer changes with the fee and incumbent-volume response.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.93\linewidth]{fig5_market_profit.pdf}
+\caption{Illustrative change in operating profit. New assets, turnover and additional costs follow the central scenario. The black curve preserves baseline profit; the cross marks the central case.}\label{fig:profit}
+\end{figure}
+
+\subsection{Settlement savings and the loss of netting}
+A reduction in required collateral releases a stock of resources; it is not recurring revenue of the same amount. Applying an assumed annual financing rate of 5\% to the USD 3.0 billion clearing-fund difference reported after T+1 gives USD 150 million per year of gross financing-cost equivalent. This calculation assumes the reduction persists and all released resources would otherwise bear that rate. It excludes implementation costs and does not identify a tokenization benefit.
+
+An illustrative netting example shows why immediate gross settlement need not minimize funding. If daily gross obligations are USD 1 billion and a net process requires 2\% funding, the simplified requirement is USD 20 million. If continuous gross settlement instead requires a 10\% prefunded buffer, the requirement becomes USD 100 million. At 5\%, the USD 80 million difference costs USD 4 million annually. Both percentages are assumptions. Actual requirements depend on payment sequencing, collateral reuse, credit arrangements and the timing of receipts.
+
+A sensible design can retain periodic netting while extending trading and using programmable delivery-versus-payment. The economic objective is lower all-in risk-adjusted cost. The fastest possible timestamp is only one component of that objective.
+
+\section{EACT as a contract for AI compute}
+\subsection{Energy accounting and service quality}
+For an inference request $r$ and token types $i$, let $n_{r,i}$ be usage, $e_{m,i}$ facility energy in kWh per token for model $m$, and $E_0$ the kWh denomination of one EACT. The metered debit and indexed price are
+\begin{equation}
+J_r=\frac{\sum_i n_{r,i}e_{m,i}}{E_0},\qquad
+P_t=E_0c_t(1+\mu_t),\qquad
+B_r=J_rP_t.
+\label{eq:eact}
+\end{equation}
+Here $c_t$ is an explicitly defined electricity-cost index and $\mu_t$ the agreed overhead factor. Energy must be measured or independently estimated, rather than inferred from the sales price. Otherwise the apparent anchor is circular.
+
+This denomination is physically interpretable, but a kilowatt-hour does not guarantee a particular answer quality. Contracts must state the model or performance class, permitted context length, latency, availability and treatment of failed requests. Providers cannot be treated as interchangeable merely because their power use is equal. Less efficient providers must not receive a larger bill simply by consuming unnecessary energy: the contract can cap billable energy at an audited reference intensity for the agreed service class, with overruns borne by the provider.
+
+For example, under an assumed standard workload consuming 0.00031 kWh, $E_0=1$ kWh implies a debit of 0.00031 EACT. At an assumed index of USD 0.10/kWh and overhead multiplier $1+\mu=20$, one EACT costs USD 2 and the request costs USD 0.00062. If measured energy falls 30\% with quality unchanged, the debit becomes 0.000217 EACT and the bill USD 0.000434, provided the index and multiplier are unchanged. This numerical example illustrates the contract; it is not a measurement of a named commercial model.
+
+\subsection{The condition for efficiency pass-through}
+Equation~\eqref{eq:eact} passes a reduction in energy intensity through to the customer only when the billing rule updates $e$ and does not offset the saving through $c$ or $\mu$. With a fixed multiplier, the entire indexed overhead component falls with energy use. Hardware amortization and labour need not fall at that rate. A provider may therefore be unable to honour a fixed multiplier indefinitely.
+
+An alternative cost decomposition is
+\begin{equation}
+p_{m,t}=e_{m,t}c_t+a_{m,t}+\ell_{m,t},
+\end{equation}
+where $a$ is non-energy cost per delivered unit and $\ell$ the margin. If electricity is only 5\% of total unit cost, a 30\% energy saving reduces total cost by 1.5\% when other costs remain fixed. A 30\% cut in the full customer price requires additional efficiency or a lower margin. EACT should expose these terms rather than promise savings that its accounting cannot sustain.
+
+The contract also needs an energy-index update schedule and a record of the applicable version for each request. A monthly benchmark can lower the frequency of billing changes, but creates a lag relative to actual efficiency. A volatile wholesale electricity index transfers that volatility to the customer. An energy denomination does not make purchasing power stable in fiat terms.
+
+\subsection{Token balances, redemption and asset valuation}
+EACT is a service claim with a stated denomination. It is not a general valuation rule for equities, property or intellectual property. A financial claim is valued through expected distributions and risk, schematically $P_A=\sum_t\mathbb{E}[CF_t]/(1+r_t)^t$. Electricity expenditure can affect those cash flows, but does not replace them. Even two equal-energy services may have very different market values.
+
+More transactions also need not raise the price of a payment token. For annual payment flow $F$ and turnover velocity $\nu$, required average balances satisfy the accounting identity $M=F/\nu$. If payment flow and velocity both double, required balances are unchanged. Under an indexed redeemable EACT, the contractual price is set by the pricing rule; usage growth primarily changes the quantity issued and redeemed. A speculative token with no enforceable redemption rule is a different instrument.
+
+Funding AI infrastructure through transferable future service claims could help providers match capital expenditure with contracted demand. It also creates delivery and rollover obligations. Issuance must be linked to available service capacity or clearly identified unsecured provider credit. A contract that promises unlimited instantaneous redemption against a fixed cluster invites a queue when usage peaks. Revenue should be recognized against delivered service under the relevant accounting treatment, not inferred from gross token issuance.
+
+\section{AI development, prices and economic growth}
+\subsection{From task improvement to aggregate output}
+AI affects growth through several mechanisms. It can lower the resources required for an existing task, complement workers on tasks they continue to perform, or improve the process of research and invention. These mechanisms have different time paths and distributional effects. A one-off reduction in task cost raises an output level; a sustained increase in the rate of useful invention can change a growth rate.
+
+A conventional growth-accounting representation is $Y=AK^{\alpha}L^{1-\alpha}$. Changes in measured output satisfy
+\begin{equation}
+\Delta\log Y=\Delta\log A+\alpha\Delta\log K+(1-\alpha)\Delta\log L.
+\end{equation}
+Compute investment contributes to capital accumulation where it produces usable services. Organizational learning and successful deployment can change productivity. Counting the same investment expenditure again as a productivity benefit would double count its contribution.
+
+\citet{acemoglu2024} derives aggregate implications from task exposure and task-level savings. His archived working-paper calculation places an upper estimate of approximately 0.66\% on the TFP level gain over ten years under its assumptions, with a lower estimate after adjusting for harder tasks. That is a conditional estimate, not a ceiling on all future AI. It illustrates why a large improvement in one occupation need not produce an equally large aggregate change.
+
+For transparent sensitivity analysis, define the first-order net resource-productivity gain
+\begin{equation}
+g_A=saz-i,
+\label{eq:growth}
+\end{equation}
+where $s$ is the share of baseline economic task cost eligible for improvement, $a$ adoption within that share, $z$ the proportional saving on adopted tasks, and $i$ the implementation and complementary-resource burden relative to baseline output. This simplified accounting assumes resources saved can be productively redeployed and output quality is maintained. It omits general-equilibrium price responses and is not a replication of a national-accounts model.
+
+With $s=0.20$, $a=0.50$, $z=0.15$ and $i=0.003$, the gross resource saving is 1.5\% and the net output-level equivalent is 1.2\%. Spread evenly over ten years, $(1.012)^{1/10}-1$ is approximately 0.119\% per year. A low case gives 0.05\% in total and a high case 4.0\%; their inputs and annualized equivalents are reported in the replication table. \input{growth_table}
+These values are constructed scenarios. They cannot be interpreted as confidence intervals or predictions for T\"urkiye or the world.
+
+\subsection{Knowledge production and physical constraints}
+An endogenous-growth interpretation can represent idea production as $\dot A=\phi R_A^{\lambda}A^{\chi}$, where $R_A$ is effective research effort. AI may increase effective effort per researcher or reduce the cost of searching candidate solutions. Sustained growth would still depend on validating ideas, adopting them and obtaining complementary capital. This paper does not estimate $\phi$, $\lambda$ or $\chi$ and therefore makes no numerical forecast of this channel. Tokenization affects its financing or contracting conditions only if it changes funding costs, entry or access to services.
+
+Compute supply places a separate limit on adoption. If $H_t$ is available hardware time, $q_t$ service throughput per unit hardware time and $\mathcal E_t$ available facility energy, delivered queries obey
+\begin{equation}
+Q_t\leq\min(H_tq_t,\mathcal E_t/e_t).
+\end{equation}
+More accurate models may require longer reasoning or additional tool calls, so useful-task cost can rise even as token price falls. An application should measure successful outcomes per dollar, including retries and human review. AI-generated financial transactions also require delegated spending limits and reconciliation: an automated user is not itself evidence of economically useful demand.
+
+\subsection{Demand elasticity, revenue and the rebound in energy use}
+For a constant-quality service with price ratio $x=p_1/p_0$, demand elasticity $\varepsilon$ and capacity ratio $k$, define
+\begin{equation}
+\frac{Q_1}{Q_0}=\min(x^{-\varepsilon},k),\qquad
+\frac{R_1}{R_0}=x\min(x^{-\varepsilon},k).
+\label{eq:elasticity}
+\end{equation}
+When capacity is unconstrained, revenue rises after a price cut if $\varepsilon>1$, stays unchanged at one, and falls below one. This condition refers to gross service revenue. It does not establish provider profit or token appreciation.
+
+At $x=0.7$ and $\varepsilon=1.5$, quantity rises to 1.707 times baseline and revenue to 1.195 times baseline. With $k=1.2$, revenue instead becomes 0.84 of baseline. If energy per query also falls to 0.7 of baseline, total energy follows $\mathcal E_1/\mathcal E_0=0.7(Q_1/Q_0)$, giving 1.195 without the capacity limit and 0.84 with it. Efficiency can therefore coexist with higher total power demand. The equality between the revenue and energy ratios here follows from the deliberately matched price and intensity reductions; it is not a general empirical law.
+
+\input{demand_table}
+The demand model permits existing customers to consume more and new customers to enter, but does not distinguish those margins. Deployment decisions should estimate them separately. A price cut that mostly generates repeated low-value queries has a different social value from one that makes previously uneconomic business tasks feasible.
+
+\section{Implications for a liberal market economy}
+\subsection{Competition and access}
+Here a liberal market economy means a system of voluntary exchange, enforceable property claims and contestable entry, with prices coordinating decentralized decisions. The proposed infrastructure can support those functions by making service terms comparable and reducing the fixed cost of entering a transaction. Portable ownership records and service histories can also make switching less expensive. These are mechanisms to test, not evidence that every tokenized platform increases competition.
+
+The strongest version of the EACT proposal is a competitive procurement standard. A purchaser specifies acceptable service quality and requests bids with disclosed energy and non-energy terms. Suppliers can compete on efficiency, reliability and margin. Auditable reference intensities allow comparisons without requiring one model's linguistic tokens to be equivalent to another's. A portable claim would be useful only to the extent that eligible providers agree to honour it on disclosed terms.
+
+Network effects can work in the opposite direction. A dominant ledger, exchange, identity provider or compute supplier can make participation conditional on its own fees and interfaces. Interoperability and credible exit matter more for contestability than the number of tokens created. Tokenization can reduce one intermediary's role while introducing another that controls custody, access or dispute resolution.
+
+\subsection{Who receives the gains}
+Revenue transfers between intermediaries and customers do not automatically increase aggregate welfare. A lower fee may reduce exchange profit while leaving users better off. More trades may reflect improved risk sharing, but can also reflect arbitrage across fragmented venues or unnecessary portfolio churn. A welfare assessment must therefore examine execution quality and real resource costs alongside turnover.
+
+AI adds a distributional question. A service may lower production costs while concentrating returns among owners of scarce accelerators, data or distribution channels. Workers may gain through complementary tools, face displacement on particular tasks, or need costly retraining. This paper's output scenarios do not establish the sign of changes in wages or inequality. Those outcomes require evidence on employment, compensation, ownership and the use of savings.
+
+Tokenization can broaden access to a claim on productive capital, but fractional access does not ensure informed participation or favourable returns. A defensible measure of inclusion is the number and diversity of participants able to transact at reasonable all-in cost, together with the rights they receive. Counting newly created wallet addresses would not answer that question.
+
+\subsection{Institutional and physical limits}
+For cross-border adoption, rights, taxation, investor eligibility and insolvency treatment remain jurisdiction specific. This paper addresses their economic importance without asserting legal permission for a particular issuance. Operational continuity requires arrangements for funding, monitoring and recovery that are available during the advertised service hours.
+
+For an economy developing its own AI sector, including T\"urkiye, the relevant cost comparison includes hardware access, financing, skilled labour and integration as well as electricity. A low energy index alone cannot establish a cost advantage for every AI service. Domestic compute claims could assist contracting if they make supply verifiable and terms portable. A token cannot remove an import constraint on accelerators or guarantee access to a reliable grid connection.
+
+\section{A testable research programme and limitations}
+The integrated proposition should be evaluated in stages. For extended trading, a panel at security, venue and hour level can compare changes in total weekly volume and execution quality around an implementation date. A difference-in-differences specification could use securities or venues with different rollout dates, while checking pre-trends and accounting for concurrent fee changes and market volatility. Spillovers into comparison venues would weaken identification. The outcome must include displaced daytime activity, not just new-session volume.
+
+For tokenization, the comparison should hold the underlying claim constant where possible. Matched traditional and tokenized claims can reveal differences in effective spreads, settlement failures, collateral use and servicing cost. Selection into tokenization, unequal legal rights and differences in eligible investors must be recorded. Total asset value cannot be treated as an incremental traded flow, and identical claims on multiple networks must be deduplicated.
+
+For EACT, a pilot should meter facility energy and successful service outcomes by model, workload, batching policy and hardware. Random assignment of comparable workloads across a fixed-price contract and the indexed contract can test pass-through and billing variability. Independent meter checks and an audit of reference intensities are prerequisites. The pilot must report failed requests and idle or reserved capacity, because excluding them can make energy efficiency appear better than the delivered service warrants.
+
+For macroeconomic effects, firm-level adoption data should be linked to costs, output quality, employment and investment. The cost shares in equation~\eqref{eq:growth} need measurement. The design must distinguish a productivity improvement from additional demand or a price change. Consumer surplus from cheaper digital services may escape revenue-based measures, while the cost of transition may precede any output gain.
+
+The main limitations are the absence of an identified causal estimate for continuous tokenized markets, unestimated demand elasticities and the simplified treatment of liquidity. Scenario inputs are not probability distributions. The source review is targeted rather than systematic. The archived sources support bounded institutional and empirical claims; they do not establish that universal tokenization will occur. No EACT deployment or settlement system was implemented for this study.
+
+\section{Conclusion}
+Energy-anchored compute provides a concrete contract design for an economy in which AI services become more widely traded. Its value lies in observable billing inputs and a testable efficiency pass-through rule. Continuous markets and transferable asset claims can extend that design to procurement, collateral movement and financing, provided the rights and delivery obligations remain clear.
+
+The calculations identify the conditions under which these changes generate revenue. In the illustrative central venue, revenue increases while operating profit falls; preserving profit requires a larger response in volume. In compute services, cheaper prices increase revenue only with sufficient demand and capacity. Neither result implies higher token prices or a proportional increase in national income.
+
+A liberal economic case for the proposal rests on lower all-in transaction costs, meaningful entry and better allocation of productive resources. The next empirical step is to measure those outcomes in matched market and compute pilots. The evidence required is completed service, enforceable transfer and resources saved per useful outcome.
+
+\section*{Reproducibility and declarations}
+The calculations, scenario inputs, tests and archived source records accompany this paper at \url{https://github.com/erhansenlik/eact-tokenized-economy} (private research access). Run \texttt{python3 reproduce.py} from the repository root; \texttt{python3 reproduce.py --pdf} also compiles the manuscripts when LaTeX is installed. Source observations retain publication dates and retrieval metadata. Third-party documents remain subject to their own terms.
+
+Claude and OpenAI Codex assisted with research support, code and manuscript preparation. This document is a research manuscript, not a report of a deployed token or a journal-accepted article. The author must review the final text and supply funding and competing-interest declarations before journal submission. No absence of funding or conflicts is assumed.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

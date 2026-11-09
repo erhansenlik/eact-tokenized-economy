@@ -1,0 +1,15 @@
+.DS_Store
+.claude-flow/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc

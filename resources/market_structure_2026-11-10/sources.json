@@ -1,0 +1,155 @@
+[
+  {
+    "id": "nyse2026",
+    "title": "The New York Stock Exchange Develops Tokenized Securities Platform",
+    "url": "https://ir.theice.com/press/news-details/2026/The-New-York-Stock-Exchange-Develops-Tokenized-Securities-Platform/default.aspx",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "dtcc2026",
+    "title": "DTCC Tokenization Service Goes Live",
+    "publication_date": "2026-10-28",
+    "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+    "access_date": "2026-11-10",
+    "file": "dtcc2026.html",
+    "sha256": "8061197c05a2727ca3c1afe16b36d2f91f0bef4d555c2ce7b5797f3085f9f477",
+    "bytes": 316796,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "nasdaq2026",
+    "title": "Nasdaq Explains: What is 23/5 Trading?",
+    "publication_date": "2026-10-23",
+    "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+    "access_date": "2026-11-10",
+    "file": "nasdaq2026.html",
+    "sha256": "ff8d4e48b1ed49b52c240fcadb584f1fdd86c089b522820af4234319bee1709d",
+    "bytes": 184880,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "dtcc2024",
+    "title": "T+1 After Action Report",
+    "publication_date": "2024-09-12",
+    "url": "https://files.dtcc.com/download/assets/T1-After-Action-Report/e72829eeceb211f086f70aec4933d5f6",
+    "access_date": "2026-11-10",
+    "file": "dtcc2024.pdf",
+    "sha256": "f48574fcf3cd0e9fb0785961132b9bc9bf36e1a6fdf913959cb07aad22e14c1e",
+    "bytes": 986678,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "dtccrelease2024",
+    "title": "SIFMA, ICI, and DTCC Release T+1 After Action Report",
+    "publication_date": "2024-09-12",
+    "url": "https://www.dtcc.com/press-releases/2024/sifma-ici-and-dtcc-release-t1-after-action-report",
+    "access_date": "2026-11-10",
+    "file": "dtccrelease2024.html",
+    "sha256": "adba00956067a3823d401c36c7836a041d88d1abc7f5e67829873b3b456312a4",
+    "bytes": 317117,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "bis2024",
+    "title": "Tokenisation in the context of money and other assets",
+    "publication_date": "2024-10-21",
+    "url": "https://www.bis.org/publications/tokenisation-context-money-and-other-assets-concepts-and-implications-central-banks.pdf",
+    "access_date": "2026-11-10",
+    "file": "bis2024.pdf",
+    "sha256": "0904b6de2a3bf581e51ff2e87514122513139f7b0d79a40b1f00610ef7494e63",
+    "bytes": 2364233,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "fsb2024",
+    "title": "The Financial Stability Implications of Tokenisation",
+    "publication_date": "2024-10-22",
+    "url": "https://www.fsb.org/uploads/P221024-2.pdf",
+    "access_date": "2026-11-10",
+    "file": "fsb2024.pdf",
+    "sha256": "1a920cf8fae0dd9cc08f1aa14ecf8c90d01c07fe0b15063ff232629d07056228",
+    "bytes": 409856,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "finra2014",
+    "title": "Regulatory Notice 14-54: Extended Hours Trading",
+    "publication_date": "2014-12",
+    "url": "https://www.finra.org/sites/default/files/notice_doc_file_ref/Notice_Regulatory_14-54.pdf",
+    "access_date": "2026-11-10",
+    "file": "finra2014.pdf",
+    "sha256": "457b2286581423ccb027e3516e0f0c693a2b2af1f6ddccc63f0a50bbf23e6290",
+    "bytes": 68804,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "ice2025",
+    "title": "Intercontinental Exchange Reports Strong Full Year 2025 Results",
+    "url": "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Reports-Strong-Full-Year-2025-Results/",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "nysehours",
+    "title": "Holidays and Trading Hours",
+    "publication_date": "2026-11-10 access",
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "access_date": "2026-11-10",
+    "file": "nysehours.html",
+    "sha256": "d2a7bccb73687e31814ef3209fa1e51822b7022301571ff4c9936eade47dd910",
+    "bytes": 125160,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "sec2026",
+    "title": "Order approving Nasdaq 23/5 trading",
+    "url": "https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105199.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "acemoglu2024",
+    "title": "The Simple Macroeconomics of AI",
+    "publication_date": "2024-05",
+    "url": "https://www.nber.org/system/files/working_papers/w32487/w32487.pdf",
+    "access_date": "2026-11-10",
+    "file": "acemoglu2024.pdf",
+    "sha256": "ffb04f119539228da2db0699530425e56e815c890b6ebe7b5c932675e2eebdb0",
+    "bytes": 819848,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "brynjolfsson2025",
+    "title": "Generative AI at Work (NBER Working Paper 31161, archived 2023 version)",
+    "publication_date": "2023-04",
+    "url": "https://www.nber.org/system/files/working_papers/w31161/w31161.pdf",
+    "access_date": "2026-11-10",
+    "file": "brynjolfsson2025.pdf",
+    "sha256": "9af82b90f2a94f8757ace8c7b7ef0934b145a00f4156fc806f4fb8a33e1bddc2",
+    "bytes": 1003328,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "stanford2025",
+    "title": "Artificial Intelligence Index Report 2025",
+    "publication_date": "2025",
+    "url": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
+    "access_date": "2026-11-10",
+    "file": "stanford2025.pdf",
+    "sha256": "eef7a13bf536a20dc29a95943c3202942fa00ed5d1030c06eabce9c31e9da07a",
+    "bytes": 30264659,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "iea2026",
+    "title": "Key Questions on Energy and AI",
+    "publication_date": "2026",
+    "url": "https://iea.blob.core.windows.net/assets/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf",
+    "access_date": "2026-11-10",
+    "file": "iea2026.pdf",
+    "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
+    "bytes": 6135548,
+    "status": "archived; cited content checked against text"
+  }
+]

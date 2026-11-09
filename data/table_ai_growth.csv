@@ -1,0 +1,4 @@
+scenario,task_cost_share,adoption,cost_saving,implementation_share,net_output_level_gain,equivalent_annual_gain_10y
+Low,0.1,0.25,0.1,0.002,0.0005000000000000004,4.998875356121424e-05
+Central,0.2,0.5,0.15,0.003,0.012,0.0011935688235138464
+High,0.3,0.75,0.2,0.005,0.04,0.003929772702200518

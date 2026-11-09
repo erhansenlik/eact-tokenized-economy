@@ -1,0 +1,42 @@
+\section{Results}\label{sec:results}
+
+\paragraph{LLM tokens are priced far above their energy content.} Figure~\ref{fig:llm} shows the energy-implied price of the rolling flagship of each developer. Over the window, medians range from 0.83\,USD/kWh (Meta) to 32.4\,USD/kWh (Anthropic) (Table~\ref{tab:mu}). Against US industrial electricity, the pooled median markup over developer-days is $\mu\approx61$; that is, a user pays roughly sixty times the electricity cost of the energy embodied in a standard query. Because energy per query is held common across developers, the cross-developer ratio of energy-implied prices (median 42, range 28--120 on days with at least eight developers) measures price dispersion, not energy dispersion.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{fig1_llm_energy_implied_price.pdf}
+\caption{Energy-implied price of a standard query (500 input / 300 output tokens) for each developer's rolling flagship, median over energy uncertainty; log scale. Grey band: electricity price range across the three regions. Steps are model successions or price changes between archive snapshots.}\label{fig:llm}
+\end{figure}
+
+\paragraph{Bitcoin is priced close to its energy content.} The energy-implied price of a newly issued BTC has a median of 0.070\,USD/kWh (0.054--0.087 over the window), between Turkish wholesale and US or Chinese industrial electricity (Figure~\ref{fig:btc}; $\mu\approx-0.20$ against US industrial and $+0.20$ against the Turkish PTF). A market-priced token whose value tracks the cost of the energy used to produce it is therefore empirically observable. The 5th--95th percentile band is wide because the CBECI bounds are wide.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{fig2_btc_vs_electricity.pdf}
+\caption{Energy-implied price of a newly issued BTC (median and 5th--95th percentile) against electricity prices. Shaded period: BTC network power interpolated.}\label{fig:btc}
+\end{figure}
+
+\paragraph{Proof-of-stake and consensus ledgers carry almost no energy per coin.} For ETH, SOL and XRP the energy per coin in circulation is of the order of $10^{-2}$\,kWh per year or less, so their energy-implied prices are $10^{3}$--$10^{6}$\,USD per (kWh/yr per coin) (Figure~\ref{fig:pos}). Their market value is not anchored to energy in any meaningful sense.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{fig3_pos_energy_implied_price.pdf}
+\caption{Energy-implied price of ETH, SOL and XRP per coin in circulation (annualised network energy); log scale; median and 5th--95th percentile.}\label{fig:pos}
+\end{figure}
+
+\begin{table}[h]\centering\small
+\caption{Energy-implied price and markup over electricity, medians over the window.}\label{tab:mu}
+\begin{tabular}{lrrrr}\toprule
+Asset & $\pi$ (USD/kWh) & $\mu$ vs USA ind. & $\mu$ vs China & $\mu$ vs T\"urkiye \\\midrule
+Anthropic & 32.39 & 373 & 370 & 1069 \\
+OpenAI & 22.67 & 261 & 264 & 347 \\
+Google & 14.90 & 161 & 166 & 251 \\
+Alibaba & 7.77 & 83 & 87 & 117 \\
+Z.ai & 3.40 & 36 & 37 & 56 \\
+Moonshot & 2.87 & 32 & 32 & 76 \\
+SpaceXAI & 2.63 & 28 & 28 & 46 \\
+Xiaomi$^{a}$ & 1.55 & 16 & 16 & 26 \\
+Meta & 0.83 & 8.5 & 8.5 & 16 \\\midrule
+BTC (per issued coin) & 0.070 & $-0.20$ & $-0.19$ & 0.20 \\\bottomrule
+\end{tabular}\\[2pt]
+\footnotesize $^{a}$ 240 days (from January 2026). $\mu$ is the median of daily ratios, so it is not exactly $\pi/c-1$ of the medians.
+\end{table}
+
+\paragraph{Stability of the anchor depends on the electricity index.} Over the window, the coefficient of variation of the USD price of a standard query (cross-developer median) is 0.23. That of US industrial electricity is 0.033 and that of the Chinese tariff in USD (exchange-rate variation only) is 0.020, but that of the Turkish day-ahead price in USD is 0.39. An EACT whose fiat price follows $c(t)$ would thus be several times more stable than observed token prices if indexed to a regulated or averaged price, but less stable if indexed to a volatile spot market such as the Turkish PTF in spring 2026. In the terms of Proposition~\ref{prop:vol}, the stability condition holds for the US and Chinese indices and fails for the Turkish day-ahead index over this window.

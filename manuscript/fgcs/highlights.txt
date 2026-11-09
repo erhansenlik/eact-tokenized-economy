@@ -1,0 +1,5 @@
+- EACT prices LLM inference in energy units rather than money per token
+- Metering tiers, revision protocol and market mechanisms are specified
+- LLM tokens are priced about 60 times their embodied electricity cost
+- EACT keeps price/cost near 2.0 as efficiency rises; list prices do not
+- Anchor stability hinges on the volatility of the electricity index

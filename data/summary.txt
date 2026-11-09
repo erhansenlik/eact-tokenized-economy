@@ -1,0 +1,21 @@
+    asset  days  pi_median  pi_min  pi_max  mu_USA (industrial)  mu_China (median tariff)  mu_Türkiye (PTF)
+Anthropic   362     32.391  19.434  97.172              373.028                   369.742          1068.578
+   OpenAI   362     22.674  11.742  37.249              261.122                   264.255           346.702
+   Google   362     14.900   2.429  14.900              161.484                   165.997           250.982
+     Meta   362      0.826   0.826   6.154                8.538                     8.472            16.456
+ SpaceXAI   362      2.632   0.810   9.069               28.081                    28.362            46.480
+  Alibaba   362      7.774   2.421   9.069               82.679                    87.248           116.881
+ Moonshot   362      2.867   1.798  19.434               32.410                    31.691            75.770
+     Z.ai   362      3.401   2.105   6.543               36.317                    37.111            56.120
+   Xiaomi   240      1.550   0.428   4.535               15.902                    16.310            25.897
+      BTC   364      0.070   0.054   0.087               -0.198                    -0.191             0.203
+
+Cross-developer max/min ratio of energy-implied price (days with >=8 developers, n=362): median 41.8, min 28.0, max 120.0
+Pooled LLM markup over US industrial electricity, median over developer-days: 61
+
+Coefficient of variation over the window:
+  LLM query price, cross-developer median: 0.232
+  USA industrial electricity: 0.033
+  China median tariff (FX only): 0.020
+  Türkiye PTF (USD): 0.390
+  BTC price: 0.199

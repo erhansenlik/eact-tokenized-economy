@@ -1,0 +1,75 @@
+# EACT: tokenized markets and AI growth
+
+**Author: Erhan Şenlik**
+
+Research on energy-denominated AI compute, continuous trading, asset tokenization and their effects on competition, pricing, revenue and economic growth. The package contains a complete analytical manuscript, reproducible scenario calculations and an earlier energy-pricing study.
+
+## Read the paper
+
+- [Main paper (PDF)](manuscript/tokenized_economy/main.pdf): *Energy-anchored compute in a tokenized economy: continuous markets, artificial intelligence and the conditions for growth*.
+- [Editable LaTeX](manuscript/tokenized_economy/main.tex) and [references](manuscript/tokenized_economy/references.bib).
+- [Evidence ledger](docs/evidence_ledger.md): observations, assumptions, source locations and limits.
+- [Turkish summary](docs/ozet_tr.md).
+
+Evidence cutoff: **10 November 2026**. Numerical market and growth scenarios are conditional calculations, not forecasts or measured causal effects. The paper distinguishes a token's price, provider revenue, operating profit and economy-wide value added.
+
+## Main findings from the scenarios
+
+| Quantity | Result | Interpretation |
+|---|---:|---|
+| Weekly availability, 24/7 versus 6.5/5 | 5.17× | Hours, not predicted volume |
+| Weekly availability, 24/7 versus 16/5 | 2.10× | Includes the existing extended-session alternative |
+| Central venue revenue change | +10.5% | Assumes +35% total volume and a fee reduction |
+| Central venue operating-profit change | −7.5% | Includes additional annual operating costs |
+| Existing-volume uplift preserving baseline profit | 32.5% | Also requires USD 100 billion new-asset turnover |
+| AI revenue after a 30% price cut, elasticity 1.5 | +19.5% | Unconstrained capacity |
+| Same AI price cut with capacity capped at 1.2× | −16% | Supply limits the demand response |
+| Central task-cost scenario | +1.2% output level | Approximately 0.119% annual equivalent over ten years |
+
+## Reproduce
+
+Python 3.11 or later. The exact installed package versions used for the local run are recorded in `requirements.txt`.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python reproduce.py
+python -m unittest discover -s tests -v
+```
+
+Inputs are archived locally; analysis does not require network access. `reproduce.py` runs the scripts in dependency order, regenerates tables and figures, then runs checks. It rewrites generated outputs under `data/` and `manuscript/`.
+
+To compile the new paper and three inherited journal variants, install TeX Live with `latexmk`, `elsarticle`, `natbib`, `url`, `xurl` and the packages declared in the manuscript preambles, then run:
+
+```sh
+python reproduce.py --pdf
+```
+
+For the new scenarios alone:
+
+```sh
+python code/07_market_economics.py
+python code/08_manuscript_tables.py
+```
+
+## Project layout
+
+- `code/01` to `06`: archived rolling model prices, energy-price panel, figures, summary statistics, training-cost benchmark and pricing simulation.
+- `code/07_market_economics.py`: venue accounts, sensitivity figure, AI demand/capacity and task-cost growth scenarios.
+- `code/08_manuscript_tables.py`: tables generated from CSV results, including corrected legacy simulation results.
+- `data/`: derived results and the historical CBECI input.
+- `manuscript/tokenized_economy/`: primary integrated paper.
+- `manuscript/applied_energy/`, `tfsc/`, `fgcs/`: earlier energy-study journal drafts, rebuilt with calculation corrections. Their editorial placeholders remain visible; they are not submission-ready substitutes for the main paper.
+- `manuscript/main.tex`, `Claude outputs/`: historical drafts retained for provenance.
+- `resources/market_structure_2026-11-10/`: primary sources, extracted text and SHA-256 source manifest for the expansion.
+- `resources/snapshots/`: earlier price, energy and model snapshots.
+- `tests/`: calculation invariants, clearing equality, data integrity and source-copy checks.
+
+## Scope and source rights
+
+The project does not issue tokens, operate an exchange, trade assets or deploy a billing service. An EACT is a proposed service contract, not a claim that energy determines every asset's fair value. Universal tokenization is treated as a design ambition subject to the rights and obligations of each asset.
+
+This private research repository includes third-party source copies. Those sources retain their original terms; inclusion does not grant a right to redistribute them publicly. No blanket open-source or document licence is asserted. Public release requires a source-rights review and the author's choice of licence.
+
+The main text and calculations are complete as an analytical research manuscript. Journal submission still requires the author's final review and funding/competing-interest declarations. There is no journal acceptance, independent peer review, live EACT pilot or causal validation of the scenario assumptions.

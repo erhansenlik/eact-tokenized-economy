@@ -1,0 +1,33 @@
+\section{Data}\label{sec:data}
+
+\paragraph{Window.} 23 September 2025 -- 22 September 2026, daily.
+
+\paragraph{Model selection.} Models are selected by a reproducible rule rather than by hand. From the Arena Text leaderboard (overall ranking; Bradley--Terry scores from 8.1 million pairwise human votes over 402 models; leaderboard dated 13 September 2026, retrieved 23 September 2026) \citep{arena2026text}, the highest-ranked model of each developer is taken, and the first five developers headquartered outside China and the first five headquartered in China are retained. Where a developer's top model has no listed API price, its highest-ranked priced model is used instead (two cases: SpaceXAI and Moonshot). Rank confidence intervals overlap widely, so the ordering within the set is not statistically sharp.
+
+\paragraph{Listed prices.} Table~\ref{tab:prices} reports the standard-tier listed prices on 23 September 2026, taken from the providers' own pricing pages \citep{providerpricing2026}; for Meta and Xiaomi, whose pricing pages could not be retrieved, from the OpenRouter public model list \citep{openrouter2026models}. Prices listed on the leaderboard agree with the provider pages for all ten models. Two providers apply promotional prices during the window (Google until 31 December 2026; OpenAI at least until 21 November 2026).
+
+\begin{table}[h]\centering\small
+\caption{Selected models and listed API prices, standard tier, per $10^6$ tokens (23 September 2026).}\label{tab:prices}
+\begin{tabular}{llllrr}\toprule
+Group & Developer & Model & Currency & Input & Output \\\midrule
+Non-Chinese & Anthropic & Claude Fable 5 & USD & 10.00 & 50.00 \\
+ & Meta & Muse Spark 1.2$^{b}$ & USD & 1.25 & 4.25 \\
+ & Google & Gemini 3.8 Flash$^{a}$ & USD & 0.75 & 3.75 \\
+ & OpenAI & GPT-5.6 Sol$^{a}$ & USD & 4.00 & 20.00 \\
+ & SpaceXAI & Grok 4.20 (0309, reasoning) & USD & 1.25 & 2.50 \\\midrule
+Chinese & Moonshot & Kimi K2.6 & USD & 0.95 & 4.00 \\
+ & Z.ai & GLM-5.3 & USD & 1.40 & 4.40 \\
+ & Alibaba & Qwen3.8-Max & CNY & 12.00 & 36.00 \\
+ & Baidu & ERNIE-5.1 ($\le$32k input) & CNY & 4.00 & 18.00 \\
+ & Xiaomi & MiMo-V2.5-Pro$^{b}$ & USD & 0.435 & 0.87 \\\bottomrule
+\end{tabular}\\[2pt]
+\footnotesize $^{a}$ Promotional price. $^{b}$ Secondary source (OpenRouter). CNY prices to be converted at the central-bank reference rate.
+\end{table}
+
+\paragraph{Consequence for the 12-month window.} All selected models for which a release date is available were released between 31 March and 3 September 2026; none existed throughout the window. Within the window, variation in the price of frontier inference therefore arises mainly from \emph{model succession} rather than from price changes of a fixed model. The price series is therefore constructed as a \emph{rolling flagship series}: for each developer and each day $t$ of the window, the developer's top-ranked generally available model at $t$ and its listed price at $t$ are used, and each model succession is marked as an event. Historical availability and prices are taken from twelve archived copies of the OpenRouter public model list (Wayback Machine, 26 September 2025 -- 20 September 2026; no capture in May 2026) plus the current list \citep{openrouter2026models,openrouterarchive}. The flagship of a developer at a snapshot is its model with the highest \emph{current} Arena score among its priced models listed on that date; prices are held constant between snapshots. Baidu has no Arena-ranked model on OpenRouter and is excluded from the time series; Xiaomi enters in January 2026.
+
+\paragraph{Crypto assets.} Daily prices and market capitalisations (supply = capitalisation/price) are from CoinGecko \citep{coingecko2026}. BTC network power (central estimate with lower and upper bounds) is from the Cambridge Bitcoin Electricity Consumption Index \citep{cbeci2026}, published daily up to 22 March 2026; after that date it is linearly interpolated to the index value of 23 September 2026 (flagged in all figures). Issuance is 3.125 BTC per block at the window-average 143.14 blocks per day (52{,}244 blocks between 22 September 2025 and 22 September 2026) \citep{mempool2026}. Annual network electricity is 7.87\,GWh for Ethereum (range 1.26--11.49) and 13.48\,GWh for Solana \citep{ccaf2026ethereum}, and 0.19--0.48\,GWh for the XRP Ledger (two MiCA disclosures) \citep{xrplcommons2026}; for Solana, which is reported as a point value, the relative range of Ethereum is applied.
+
+\paragraph{Electricity.} United States: EIA monthly average retail price to industrial (primary) and commercial customers, available to June 2026 and carried forward thereafter \citep{eia2026epm}. T\"urkiye: EP\.{I}A\c{S} monthly arithmetic mean day-ahead market clearing price (PTF), September 2025 -- August 2026, carried forward for September 2026 \citep{epias2026reports}; this is a wholesale price excluding network charges and levies. China: no public daily or monthly national price exists; the provincial large-industrial tariffs reported by Qiu et al.~\citep{qiu2024china} are used as a static distribution (median, minimum and maximum). CNY and TRY are converted with ECB daily reference rates \citep{ecb2026fx}.
+
+\paragraph{Source rule.} Every data source is held as a dated copy in the replication archive.
