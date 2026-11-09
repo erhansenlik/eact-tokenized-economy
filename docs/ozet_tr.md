@@ -1,3 +1,5 @@
+> [Türkçe tam makale ve yeni değerleme/ETF bölümü (PDF)](../manuscript/tokenized_economy_tr/main.pdf). Aşağıdaki metin önceki kısa özettir.
+
 # Enerjiye dayalı hesaplama, tokenizasyon ve yapay zekâ ekonomisi
 
 Yazar: Erhan Şenlik

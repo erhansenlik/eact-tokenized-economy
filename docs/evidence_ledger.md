@@ -51,3 +51,11 @@ The revised prose was written as an original synthesis with attributed empirical
 ## Global extension and institutional reports
 
 The detailed indicator dictionary, evidence hierarchy, country coverage, missing-data treatment, exact J.P. Morgan editions and calculation assumptions are recorded in [global_method.md](global_method.md). Twenty-four references are now cited in the main article. Raw official responses and report copies are archived under `resources/global_economy_2026-11-10/`, with failed requests explicitly retained in its manifest.
+
+## Bilingual valuation extension, 10 November 2026
+
+The full Turkish manuscript preserves the English sections, display equations, citation keys, numeric tables and figures, including the new claim-valuation section. Bibliographic titles remain in their original languages. Both editions use decimal points and comma thousands separators to keep calculations comparable.
+
+SEC’s 23 February 2023 investor bulletin supports the NAV and authorized-participant mechanism. Its 6 December 2019 compliance guide supports the historical US institutional illustration; neither establishes eligibility for an arbitrary deed, machine or patent, or provides a complete current legal assessment. URLs and scope notes are in `resources/valuation_2026-11-10/references.json`. No full third-party text is redistributed.
+
+All shop, equipment, royalty, valuation-error, fund, correlation and concentration numbers are authored hypothetical scenarios, reproduced in `data/claim_valuation.json`. Independent verification could be implemented without tokens: the information-error example is not a measured incremental token benefit. Claim-market competition is separated from monopoly in the underlying rental or licensed product. The new prose is an original synthesis with source attribution, not a quotation of institutional reports. No comprehensive external plagiarism database check is claimed.

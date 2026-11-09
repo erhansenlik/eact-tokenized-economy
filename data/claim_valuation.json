@@ -1,0 +1,18 @@
+{
+  "shop_value": 400000.0,
+  "shop_stress": 308571.4285714285,
+  "machine_value": 126142.02954343653,
+  "machine_stress": 103397.30892698582,
+  "royalty_value": 134086.2039204561,
+  "royalty_stress": 67043.10196022804,
+  "machine_decline_pct": 18.031040644243525,
+  "uncertainty_before": 52068.331172711034,
+  "uncertainty_after": 34801.0216963685,
+  "uncertainty_reduction_pct": 33.16278645279939,
+  "nav": 10.0,
+  "arbitrage_low_cost": 20000.000000000073,
+  "arbitrage_high_cost": -9999.999999999927,
+  "volatility_low_correlation": 0.10583005244258364,
+  "volatility_high_correlation": 0.17977764043395386,
+  "concentration": 0.8101
+}

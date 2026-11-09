@@ -104,6 +104,9 @@ def main():
            title='Change in annual operating profit: illustrative venue')
     fig.colorbar(im,ax=ax,label='USD million relative to baseline')
     for ext in ['pdf','png']: fig.savefig(figures/f'fig5_market_profit.{ext}',dpi=180)
+    from turkish_publication import localize_figure
+    localize_figure(fig)
+    for ext in ['pdf','png']: fig.savefig(figures/f'fig5_market_profit_tr.{ext}',dpi=180)
     plt.close(fig)
     print(pd.DataFrame(rows).to_string(index=False))
     print(pd.DataFrame(macro).to_string(index=False))

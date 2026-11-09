@@ -6,8 +6,9 @@ Research on energy-denominated AI compute, continuous trading, asset tokenizatio
 
 ## Read the paper
 
-The illustrated edition includes five explanatory figures in addition to the original profit-sensitivity plot: claim lifecycle, EACT billing, inventory financing, input-output transmission and household incidence. Vector PDF and high-resolution PNG versions are in `manuscript/figures/`.
+The bilingual illustrated edition includes seven figures: fund formation and arbitrage, the profit-sensitivity plot, and claim lifecycle, EACT billing, inventory financing, input-output transmission and household incidence. Vector PDF and high-resolution PNG versions are in `manuscript/figures/`.
 
+- [Türkçe tam makale (PDF)](manuscript/tokenized_economy_tr/main.pdf): akademik metnin tamamı; Türkçe şekiller ve tablolar, aynı denklemler ve kaynakça. [Türkçe LaTeX kaynağı](manuscript/tokenized_economy_tr/main.tex).
 - [Main paper (PDF)](manuscript/tokenized_economy/main.pdf): *Energy-anchored compute and tokenized resource claims: artificial intelligence, global production and shared welfare*.
 - [Editable LaTeX](manuscript/tokenized_economy/main.tex) and [references](manuscript/tokenized_economy/references.bib).
 - [Evidence ledger](docs/evidence_ledger.md): observations, assumptions, source locations and limits.
@@ -33,6 +34,8 @@ The expanded paper derives producer and consumer surplus from a common demand-an
 
 The international extension distinguishes property ownership, rental income, petroleum delivery and time-specific route capacity. It uses World Bank and UN observations for eight economies plus the world aggregate, and evaluates institutional evidence from J.P. Morgan alongside BIS/FSB reports. Under explicit assumptions, world inventory-financing benefits are USD 2.67bn annually before costs, or USD 0.67bn if only one quarter is additional to ordinary digitalization. These are conditional financing equivalents, not GDP forecasts.
 
+The valuation extension examines a shop ownership/rent claim, equipment leasing and patent royalties. It derives discounted cash-flow values, an audit-information sensitivity, pooled NAV, creation/redemption costs, diversification and beneficial-owner concentration. Tokenization can make an owner’s valuation contestable; it does not eliminate prices, monopolies or underlying liquidity constraints. A tokenized asset is not automatically an ETF. All new numerical cases are explicitly hypothetical.
+
 ## Reproduce
 
 Python 3.11 or later. The exact installed package versions used for the local run are recorded in `requirements.txt`.
@@ -47,7 +50,7 @@ python -m unittest discover -s tests -v
 
 Inputs are archived locally; analysis does not require network access. `reproduce.py` runs the scripts in dependency order, regenerates tables and figures, then runs checks. It rewrites generated outputs under `data/` and `manuscript/`.
 
-To compile the new paper and three inherited journal variants, install TeX Live with `latexmk`, `elsarticle`, `natbib`, `url`, `xurl` and the packages declared in the manuscript preambles, then run:
+To compile both language editions and three inherited journal variants, install TeX Live with `latexmk`, `elsarticle`, `natbib`, `url`, `xurl`, Turkish Babel support (`babel-turkish` / `texlive-lang-european`) and the packages declared in the manuscript preambles, then run:
 
 ```sh
 python reproduce.py --pdf

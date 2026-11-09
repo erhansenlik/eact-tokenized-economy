@@ -1,5 +1,6 @@
 """Publication figures from existing scenario outputs; no new empirical estimates."""
 from pathlib import Path
+from turkish_publication import localize_figure
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -22,6 +23,8 @@ def arrow(ax,a,b,color=GRAY):
 
 def save(fig,name):
     for ext in ['pdf','png']:fig.savefig(OUT/f'{name}.{ext}',dpi=210,bbox_inches='tight',facecolor='white')
+    localize_figure(fig)
+    for ext in ['pdf','png']:fig.savefig(OUT/f'{name}_tr.{ext}',dpi=210,bbox_inches='tight',facecolor='white')
     plt.close(fig)
 
 def canvas(height):
