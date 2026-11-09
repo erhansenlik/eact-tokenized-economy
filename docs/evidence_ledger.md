@@ -47,3 +47,7 @@ The service-surplus example assumes quasi-linear utility, constant-quality deman
 ## Originality review
 
 The revised prose was written as an original synthesis with attributed empirical claims. A local comparison of normalized 12-word sequences in the main paper (excluding references) against the archived source texts found no exact matches. This limited comparison does not assess all published literature, translations or conceptual similarity, and is not a plagiarism-database certificate.
+
+## Global extension and institutional reports
+
+The detailed indicator dictionary, evidence hierarchy, country coverage, missing-data treatment, exact J.P. Morgan editions and calculation assumptions are recorded in [global_method.md](global_method.md). Twenty-four references are now cited in the main article. Raw official responses and report copies are archived under `resources/global_economy_2026-11-10/`, with failed requests explicitly retained in its manifest.

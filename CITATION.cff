@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite the research manuscript when using these calculations."
-title: "Energy-anchored compute in a tokenized economy: continuous markets, artificial intelligence and the conditions for growth and shared welfare"
+title: "Energy-anchored compute and tokenized resource claims: artificial intelligence, global production and shared welfare"
 authors:
   - family-names: "Şenlik"
     given-names: "Erhan"
 type: software
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-11-10
 repository-code: "https://github.com/erhansenlik/eact-tokenized-economy"

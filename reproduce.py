@@ -14,7 +14,7 @@ def main():
     env={**os.environ,'MPLBACKEND':'Agg'}
     for name in ['01_rolling_flagships.py','02_energy_implied_prices.py','04_summary_tables.py',
                  '05_turkiye_training_cost.py','06_simulation.py','03_figures.py',
-                 '07_market_economics.py','08_manuscript_tables.py']:
+                 '07_market_economics.py','09_global_economy.py','08_manuscript_tables.py']:
         print(f'Running {name}',flush=True)
         subprocess.run([sys.executable,str(BASE/'code'/name)],cwd=BASE,env=env,check=True)
     subprocess.run([sys.executable,str(BASE/'manuscript/build_variants.py')],cwd=BASE,check=True)

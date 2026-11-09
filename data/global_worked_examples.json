@@ -1,0 +1,13 @@
+{
+  "housing_NOI_USD": 20000,
+  "housing_value_at_5pct": 400000.0,
+  "housing_value_at_4_5pct": 444444.44444444444,
+  "road_daily_capacity": 10000,
+  "road_reserved_rights": 8000,
+  "road_right_fee_USD": 2,
+  "road_annual_gross_fees_USD": 5840000,
+  "service_ULC_initial": 2.0,
+  "service_ULC_after": 1.8333333333333333,
+  "inventory_breakeven_days_at_5bps_cost": 9.125,
+  "token_only_breakeven_days_at_5bps_cost": 36.5
+}

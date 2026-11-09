@@ -19,3 +19,16 @@ The new venue and macroeconomic inputs are assumptions, not fitted estimates. Te
 ## Expanded manuscript, 10 November 2026
 
 The main article now includes an integrated resource-cost and surplus framework, a household-incidence model, comparative statics and transition-loss examples. Scenario CSVs and LaTeX tables were regenerated, and the revised primary PDF compiled to 16 pages. The prior full pipeline validation remains applicable to unchanged historical calculations; the expansion was checked with the scenario scripts and all six tests. PDF logs contain no overfull boxes or undefined references. Local 12-word sequence comparison with archived source texts found no exact matches in the article body; this does not replace a comprehensive plagiarism service or editorial review.
+
+## International and institutional extension, version 1.1.0
+
+- Primary paper expanded to **25 pages**, with **24 cited references** and author Erhan Şenlik. Title: *Energy-anchored compute and tokenized resource claims: artificial intelligence, global production and shared welfare*.
+- Seven World Bank indicator responses cover eight selected economies and the separate WLD aggregate for 2023. Missing values remain missing. Direct UN Comtrade HS2709 aggregates for China and the United States retain valuation and estimated-weight flags.
+- New country, inventory, fuel-basket, productivity, production-cost and input-output tables were generated with `09_global_economy.py` and `08_manuscript_tables.py`. They are included in the existing offline reproduction entry point before table rendering.
+- **Ten tests passed**. Four new tests cover official observation scope/missingness, stock-flow and incremental-benefit accounting, cost and network equations, and source integrity/commodity scope. The original six tests also passed.
+- Revised PDF compiled without undefined citations/references or overfull boxes. All pages were reviewed on a contact sheet; the financing results and conclusion were additionally inspected at readable resolution. Bibliography sizing removed a nearly empty final page.
+- All 24 citation keys resolve. Local normalized 12-word sequence comparison of the article body against archived texts in both source collections found no exact matches. This is a bounded textual check, not comprehensive plagiarism clearance.
+- J.P. Morgan MMF report was verified as the copyright **2026** edition, despite 2025 underlying data. Platform volume is attributed to the provider, not treated as independently established economic surplus.
+- UNCTAD's full/chapter PDF requests failed; the official report webpage was consulted through search and its official TrainForTrade summary was archived. No local full-report review is claimed.
+
+The unchanged historical analysis was not rerun through the entire pipeline for this revision; the new dependency sequence, affected scenario scripts, all ten tests and primary-PDF build were executed. The country effects are conditional sensitivities, not causal estimates or a calibrated world general-equilibrium forecast. No live rights issuance, physical inventory audit, wage survey or institutional pilot was performed.

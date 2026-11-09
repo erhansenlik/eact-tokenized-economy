@@ -1,0 +1,283 @@
+[
+  {
+    "file": "wb_NY.GDP.MKTP.CD.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/NY.GDP.MKTP.CD?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI NY.GDP.MKTP.CD",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "625f1c309b91306be1b8a3564f0ff1ac82235b7d3125b54cd41b2fe868970943",
+    "bytes": 1957
+  },
+  {
+    "file": "wb_TM.VAL.MRCH.CD.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TM.VAL.MRCH.CD?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TM.VAL.MRCH.CD",
+    "access_date": "2026-11-10",
+    "status": "failed; invalid indicator identifier; corrected by .WT suffix",
+    "sha256": "531cfc2a89937bfd09e7b2a4aeac3a5c55b79767ee4dd60ae770fd3629115f38",
+    "bytes": 128
+  },
+  {
+    "file": "wb_TX.VAL.MRCH.CD.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TX.VAL.MRCH.CD?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TX.VAL.MRCH.CD",
+    "access_date": "2026-11-10",
+    "status": "failed; invalid indicator identifier; corrected by .WT suffix",
+    "sha256": "531cfc2a89937bfd09e7b2a4aeac3a5c55b79767ee4dd60ae770fd3629115f38",
+    "bytes": 128
+  },
+  {
+    "file": "wb_SL.GDP.PCAP.EM.KD.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/SL.GDP.PCAP.EM.KD?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI SL.GDP.PCAP.EM.KD",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "c2cffd616c2e557938c9a9287af9a63307a4ccdc9c9c6ee7534044993da70102",
+    "bytes": 2240
+  },
+  {
+    "file": "wb_NV.IND.MANF.ZS.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/NV.IND.MANF.ZS?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI NV.IND.MANF.ZS",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "b971441804af82e527a057f46b1d7ce8b44c54b3735c0113b2152904e50cd0ae",
+    "bytes": 2130
+  },
+  {
+    "file": "wb_LP.LPI.OVRL.XQ.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/LP.LPI.OVRL.XQ?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI LP.LPI.OVRL.XQ",
+    "access_date": "2026-11-10",
+    "status": "verified missing observations; not used quantitatively",
+    "sha256": "25a490f353b14569d163cc5c0e0bb9affdf712d523f438729663e392e4f16b32",
+    "bytes": 2188
+  },
+  {
+    "file": "un_oil_792.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=792&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "verified empty response; not zero trade; excluded from oil calculation",
+    "sha256": "13944f0913a7ae5d580a502d0adfc321de13c11098628b0a072530a743ec7bd6",
+    "bytes": 58
+  },
+  {
+    "file": "un_oil_156.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=156&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "a082b9560cf44555a07c24926f68e15efb7e69e441e01b1c83c91764045c3bf2",
+    "bytes": 1894
+  },
+  {
+    "file": "un_oil_276.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=276&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "un_oil_699.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=699&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "un_oil_76.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=76&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "un_oil_682.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=682&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "un_oil_710.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=710&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, 2023",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "file": "wb_lpi.pdf",
+    "url": "https://documents1.worldbank.org/curated/en/099042123145531599/pdf/P17146804a6a570ac0a4f80895e320dda1e.pdf",
+    "title": "Connecting to Compete 2023",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "c26f46d9aa7cf1d04a4f0e7e5cd03ca6f631f7f6dff899472467aa8ef5afb97f",
+    "bytes": 10149852
+  },
+  {
+    "file": "un_maritime2025.pdf",
+    "url": "https://unctad.org/system/files/official-document/rmt2025ch3_en.pdf",
+    "title": "Review of Maritime Transport 2025 chapter III",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "un_maritime2024.pdf",
+    "url": "https://unctad.org/system/files/official-document/rmt2024ch3_en.pdf",
+    "title": "Review of Maritime Transport 2024 chapter III",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "wb_TM.VAL.MRCH.CD.WT.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TM.VAL.MRCH.CD.WT?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TM.VAL.MRCH.CD.WT",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "63497e7e1aab042ae57956083f5da7e6e1ebd223e1b89d7db0b97499f7d89071",
+    "bytes": 2103
+  },
+  {
+    "file": "wb_TX.VAL.MRCH.CD.WT.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TX.VAL.MRCH.CD.WT?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TX.VAL.MRCH.CD.WT",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "00b97323ec4d2efc9443076513c6ccbd3542a9549c85d25d16d27cc6bced810a",
+    "bytes": 2105
+  },
+  {
+    "file": "wb_TM.VAL.FUEL.ZS.UN.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TM.VAL.FUEL.ZS.UN?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TM.VAL.FUEL.ZS.UN",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "328bace5173db7c87300be3e2207fb2c142988cb0ac85e0eb36e7d99bb0a8a8d",
+    "bytes": 2188
+  },
+  {
+    "file": "wb_TX.VAL.FUEL.ZS.UN.json",
+    "url": "https://api.worldbank.org/v2/country/TUR;USA;CHN;DEU;IND;BRA;SAU;ZAF;WLD/indicator/TX.VAL.FUEL.ZS.UN?date=2023&format=json&per_page=100",
+    "title": "World Bank WDI TX.VAL.FUEL.ZS.UN",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "6935a90221cad095fcce34b298bfc2179c95feee69fa270e5d4e62ec10d8cc21",
+    "bytes": 2187
+  },
+  {
+    "file": "un_maritime2025.html",
+    "url": "https://unctad.org/publication/review-maritime-transport-2025",
+    "title": "UNCTAD Review of Maritime Transport 2025",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "uncitral2017.html",
+    "url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records",
+    "title": "UNCITRAL Model Law on Electronic Transferable Records 2017",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "7b161c1dba1fc304660892e974aa05459c7a29d6a6d5ee40f29f1f372332ae85",
+    "bytes": 62623
+  },
+  {
+    "file": "un_oil_842.json",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=842&cmdCode=2709&flowCode=M,X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "title": "UN Comtrade crude petroleum HS2709, United States 2023",
+    "access_date": "2026-11-10",
+    "sha256": "48b5a0929bbb5ca80d561c82f0f4c417116e5eecb57615cedd095bc7364c1094",
+    "bytes": 1923,
+    "status": "verified; cited fields or passages checked; limitations retained"
+  },
+  {
+    "file": "un_io2018.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/docs/SUT_IOT_HB_Final_Cover.pdf",
+    "title": "UN Handbook on Supply, Use and Input-Output Tables 2018",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "1f7a882552e35ef12ff837d02b9a650d9afff12913e82fd68e700ff05d1e192e",
+    "bytes": 7321371
+  },
+  {
+    "file": "un_maritime2025_press.html",
+    "url": "https://tft.unctad.org/en/2025/09/24/review-of-maritime-transport-2025-stormy-seas-for-global-shipping/",
+    "title": "UNCTAD 2025 maritime report official summary",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "0438682bafab021781bbf5873b676d436fb4445eaa6375c3cdbca926ad8c42cf",
+    "bytes": 161544
+  },
+  {
+    "file": "metadata_TM.VAL.FUEL.ZS.UN.html",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/TM.VAL.FUEL.ZS.UN",
+    "title": "World Bank indicator metadata TM.VAL.FUEL.ZS.UN",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "170929e9f72bf54d33d59d00e72b390af51ea680c6f353b5c4bc6f9eb397a91c",
+    "bytes": 60844
+  },
+  {
+    "file": "metadata_TM.VAL.MRCH.CD.WT.html",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/TM.VAL.MRCH.CD.WT",
+    "title": "World Bank indicator metadata TM.VAL.MRCH.CD.WT",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "23297d6ae5604fde9cbe60a6b46b32867a2e527eaf5cc2e08d170b5feaf9813b",
+    "bytes": 63461
+  },
+  {
+    "file": "metadata_SL.GDP.PCAP.EM.KD.html",
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.GDP.PCAP.EM.KD",
+    "title": "World Bank indicator metadata SL.GDP.PCAP.EM.KD",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "09af91c5dd33bcc6ccf9bc187189de19d5a187b042a5408d656ff666cfe4ffcd",
+    "bytes": 62464
+  },
+  {
+    "file": "jpm_privacy2024.pdf",
+    "url": "https://www.jpmorgan.com/kinexys/documents/JPMC-Kinexys-Project-Epic-Whitepaper-2024.pdf",
+    "title": "Project EPIC: Fueling Tokenized Finance with On-Chain Enterprise Privacy, Identity, and Composability",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "3285d6de3648b7ec5e4ca8cf1b91fe41b0b67c5d99a9fbc88294c4f2b040561c",
+    "bytes": 37342481,
+    "publication_year": 2024
+  },
+  {
+    "file": "jpm_mmf2026.pdf",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/emea/regional/en/insights/portfolio-insights/gl-tokenization-whitepaper.pdf",
+    "title": "Tokenization of Money Market Funds",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "3f4709802b8e4a15f173f15019f76ae47a062030dd7a36d9e18f272cda0e2fb3",
+    "bytes": 3292087,
+    "publication_year": 2026
+  },
+  {
+    "file": "jpm_kinexys2026.html",
+    "url": "https://www.jpmorgan.com/kinexys/index",
+    "title": "J.P. Morgan Kinexys operational metrics",
+    "access_date": "2026-11-10",
+    "status": "verified; cited fields or passages checked; limitations retained",
+    "sha256": "dfd04afe2a486fd94b216fc5c8e31cfaaacd064f1b1143219a41d78fdfe7a15d",
+    "bytes": 93405
+  },
+  {
+    "file": "un_maritime2025_full.pdf",
+    "url": "https://unctad.org/system/files/official-document/rmt2025_en.pdf",
+    "title": "UNCTAD Review of Maritime Transport 2025",
+    "access_date": "2026-11-10",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

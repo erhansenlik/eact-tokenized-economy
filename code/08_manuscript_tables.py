@@ -43,3 +43,27 @@ s=pd.read_csv(D/'table_service_surplus.csv')
 table(OUT/'surplus_table.tex','AI service surplus changes (USD thousand per year). Capacity rationing allocates service to the highest willingness to pay; external costs are excluded.',
       ['Capacity','Quantity ratio','Consumer gain','Producer gain','Total gain'],
       [[r.capacity,f'{r.quantity_ratio:.3f}',f'{r.consumer_gain_USD/1000:.2f}',f'{r.producer_gain_USD/1000:.2f}',f'{r.total_surplus_USD/1000:.2f}'] for r in s.itertuples()])
+
+s=pd.read_csv(D/'table_global_economy.csv')
+table(OUT/'global_baseline_table.tex','Official 2023 baselines: GDP and merchandise imports in USD billion, import/GDP ratio in percent. World is an independent aggregate, not the sum of the selected countries. Source: World Bank WDI.',
+      ['Economy','GDP','Imports','Imports/GDP'],
+      [[r.iso3,f'{r.gdp_USD/1e9:,.1f}',f'{r.imports_USD/1e9:,.1f}',f'{r.imports_gdp_pct:.2f}'] for r in s.itertuples()])
+table(OUT/'global_finance_table.tex','Conditional inventory-financing equivalents (USD million): 25 percent coverage, two days saved, annual financing rate 8 percent; token-specific column assumes only one quarter is additional to ordinary digitalization. Before implementation costs.',
+      ['Economy','Capital released','Annual equivalent','Token-specific'],
+      [[r.iso3,f'{r.capital_release_USD/1e6:,.1f}',f'{r.annual_financing_equivalent_USD/1e6:,.2f}',f'{r.incremental_token_equivalent_USD/1e6:,.2f}'] for r in s.itertuples()],label='tab:globalfinance')
+table(OUT/'global_fuel_table.tex','A hypothetical 20 percent uniform fuel-price increase at fixed quantities. Fuel shares are 2023 World Bank/UN Comtrade observations; price and terms-of-trade changes are calculated percentages, not CPI forecasts. Coverage is the recorded fuel classification.',
+      ['Economy','Fuel/imports','Fuel/exports','Import price','Terms of trade'],
+      [[r.iso3,f'{r.fuel_import_pct:.2f}',f'{r.fuel_export_pct:.2f}',f'{r.fuel_import_price_shock_pct:.2f}',f'{r.terms_trade_shock_pct:.2f}' if r.iso3!='WLD' else '--'] for r in s.itertuples()])
+s=pd.read_csv(D/'table_global_costs.csv')
+table(OUT/'global_cost_table.tex','Assumed production basket: net cost and customer price reductions in percent. Negative reductions mean increases. Pass-through is 60 percent; shocks are first-order sensitivities.',
+      ['Case','Adoption','Cost reduction','Price reduction'],
+      [[r.scenario,f'{100*r.adoption:.0f}\\%',f'{r.net_cost_reduction_pct:.2f}',f'{r.price_reduction_pct:.2f}'] for r in s.itertuples()])
+s=pd.read_csv(D/'table_network_prices.csv')
+table(OUT/'network_table.tex','Illustrative input-output propagation: changes in percent relative to unit baseline prices. Coefficients are assumed, not a national input-output calibration.',
+      ['Sector','Direct cost change','Network price change'],
+      [[r.sector,f'{r.direct_cost_change_pct:.2f}',f'{r.network_price_change_pct:.2f}'] for r in s.itertuples()])
+
+s=pd.read_csv(D/'table_global_economy.csv')
+table(OUT/'global_productivity_table.tex','GDP per employed person: 2023 World Bank baseline and the arithmetic equivalent of an assumed 3 percent improvement, in constant 2021 international dollars. This is neither wages nor a predicted AI effect; modeled employment and sector composition limit comparability.',
+      ['Economy','Output per employed person','Assumed additional output'],
+      [[r.iso3,f'{r.productivity_PPP:,.0f}',f'{r.productivity_gain3pct_PPP:,.0f}'] for r in s.itertuples()])
