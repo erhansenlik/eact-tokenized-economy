@@ -1,0 +1,35 @@
+\subsection{Information aggregation, common errors and the limits of price discovery}
+\label{sec:information}
+The valuation argument requires a mechanism linking disclosure to information, rather than assuming that a larger number of tokens makes prices accurate. Consider a single claim with uncertain terminal payoff $V\sim\mathcal N(\mu_0,\sigma_0^2)$. Values are expressed in a common discounted monetary unit, so the risk-free discount factor is normalized to one. Conditional on $V$, independent observations satisfy $y_j=V+u_j$, where $u_j\sim\mathcal N(0,\sigma_u^2)$ and $m\geq1$ is the number of genuinely independent observations. An observation can be a verified rental record or an independent assessment; it is not a wallet or trade count. The posterior-mean valuation benchmark and its error variance are
+\begin{equation}
+\widehat V_m=\frac{\mu_0/\sigma_0^2+m\bar y/\sigma_u^2}{1/\sigma_0^2+m/\sigma_u^2},\qquad
+s_m^2=\left(\frac{1}{\sigma_0^2}+\frac{m}{\sigma_u^2}\right)^{-1}.
+\label{eq:information}
+\end{equation}
+The Gaussian payoff is a local approximation and permits negative values; it is not an exact limited-liability payoff distribution. This is a minimum-mean-square-error benchmark under Gaussian assumptions, not an equilibrium theorem asserting that an exchange price equals $\widehat V_m$. Risk premia, strategic orders, inventory constraints and information-acquisition incentives are omitted. The standard Bayesian identity is used as a building block; it is not claimed as a new theorem.
+
+\textbf{Proposition 1 (conditional information improvement).} Holding the prior and signal independence fixed, more independent observations reduce posterior variance, and more precise observations reduce it. Treating $m$ continuously for comparative statics,
+\begin{equation}
+\frac{\partial s_m^2}{\partial m}=-\frac{s_m^4}{\sigma_u^2}<0,\qquad
+\frac{\partial s_m^2}{\partial\sigma_u^2}=\frac{m s_m^4}{(\sigma_u^2)^2}>0.
+\label{eq:informationstatics}
+\end{equation}
+\emph{Derivation.} Multiplying the Gaussian prior by the conditional Gaussian likelihood and completing the square gives equation~\eqref{eq:information}; differentiating its precision inverse yields equation~\eqref{eq:informationstatics}. Thus the result follows from information content, not recording technology. If conventional and tokenized arrangements supply the same observations at the same cost, their posterior benchmarks coincide.
+
+Independence is economically restrictive when investors use the same AI model, the same appraisal or the same unverified data feed. Let instead $y_j=V+b+u_j$, where the common error $b\sim\mathcal N(0,\sigma_b^2)$ is independent of $V$ and of the mutually independent $u_j$. The average observation has noise variance $z_m=\sigma_b^2+\sigma_u^2/m$, giving
+\begin{equation}
+s_{m,b}^2=\left(\frac{1}{\sigma_0^2}+\frac{1}{z_m}\right)^{-1},\qquad
+\lim_{m\to\infty}s_{m,b}^2=\left(\frac{1}{\sigma_0^2}+\frac{1}{\sigma_b^2}\right)^{-1}>0
+\label{eq:commonerror}
+\end{equation}
+for $\sigma_b>0$. The mean is sufficient because the remaining signal differences contain no information about $V$. A common component therefore prevents independent averaging from eliminating valuation uncertainty. A systematic nonzero bias is outside this zero-mean model and can create persistent misvaluation even when reported dispersion is small.
+
+With an assumed prior standard deviation of USD 100,000 and individual observation error of USD 80,000, posterior standard deviation falls from USD 62,469.50 with one observation to USD 37,139.07 with four and USD 15,799.05 with 25. Adding a USD 40,000 common error leaves USD 39,565.79 at 25 observations and a limiting floor of USD 37,139.07. Halving individual error to USD 40,000 at four observations gives USD 19,611.61 without common error, but USD 40,824.83 with the common component unchanged. These calculations are sensitivities, not estimates of tokenization or AI performance. The generated table includes all combinations used in the comparison.
+
+\input{information_table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig12_information_precision.pdf}
+\caption{Posterior valuation uncertainty under the stated Gaussian benchmark. Independent information can reduce error; a shared error leaves a positive floor. Curves are analytical sensitivities, not observed market-price accuracy.}\label{fig:information}
+\end{figure}
+
+The distinction generates a measurable hypothesis: tokenization improves valuation information only if it increases independent verified information or reduces its error beyond an equally audited conventional system. Counting additional wallets cannot test that hypothesis. A second hypothesis is that reliance on common AI inputs weakens the marginal information benefit of participation. Neither follows merely from putting appraisals on a ledger. Costly-information equilibria can sustain imperfectly informative prices, as shown by \citet{grossman1980}; the present benchmark deliberately does not endogenize acquisition costs or informed entry.

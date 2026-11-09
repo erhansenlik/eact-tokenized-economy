@@ -1,0 +1,80 @@
+\section{Market-based valuation, auditable rights and fund formation}
+\label{sec:valuation}
+\subsection{Replacing fragmented price administration with contestable price discovery}
+A shop owner could offer a recognized beneficial ownership share or a defined share of net rent; an equipment lessor could assign rental receivables or specified machine-hours; a patent holder could license a protected invention or assign a defined royalty stream. These are alternative claims, not interchangeable labels. Recording a deed reference does not itself transfer registered title. A patent protects specified claims within a legal scope and term; an unprotected idea does not become an exclusive intellectual-property right through token issuance. The proposed extension therefore begins with a rights register linking each token to the responsible issuer, priority, duration, servicing obligations and independently verifiable evidence.
+
+In this framework, tokenization can replace fragmented recording, bilateral quotation and distribution procedures with a common infrastructure for price discovery. Economic prices remain necessary. For a fixed float $\bar N$ and aggregate demand $D(P;\mathcal I)$ conditional on disclosed information $\mathcal I$, a competitive clearing price satisfies
+\begin{equation}
+D(P^*;\mathcal I)=\bar N,\qquad
+\frac{\partial P^*}{\partial\bar N}=\frac{1}{D_P}<0,
+\label{eq:claimclearing}
+\end{equation}
+provided demand is downward sloping and the local solution is interior. Here the contractual entitlement per token, information and total underlying asset are fixed; only the fraction offered for sale changes. A mechanical split changes both units and demand coordinates and is not this comparative static. More independent bids can challenge the owner's asking price. Yet an owner able to restrict the float can still influence price through scarcity. A continuous quotation is neither an independent appraisal nor proof that a large position can be liquidated at that quotation. The claim that tokenization replaces the price system is consequently interpreted as a change in its information and transaction infrastructure, with market prices continuing to coordinate competing uses.
+
+A transaction price, a model valuation and an accounting fair-value estimate answer different questions. IFRS 13 refers to an orderly exit transaction between market participants at the measurement date, using their risk assumptions \citep{ifrs13}. A token quotation alone does not establish that benchmark. Price discovery should be assessed through executable depth, independent counterparties and reconciliation with disclosed rights, including when trades are infrequent.
+
+Auditability concerns the connection between the traded claim and its underlying performance. Rent collections must reconcile with leases and bank receipts; machine usage with meters, maintenance and invoices; royalties with valid licensing contracts, reported sales and disputes. Disclosed governance must identify who may amend contracts, pledge the asset, issue additional claims or distribute proceeds. A ledger can make the recorded history inspectable while faithfully preserving a false input. Independent verification and remedies remain necessary. AI can assist reconciliation and comparison, but model-generated valuations must retain observable inputs and uncertainty.
+
+\subsection{Three claims and their discounted cash flows}
+For net distributable cash flow $CF_t$, terminal proceeds $RV_T$, annual discount rate $r$ and $N$ equal-ranking units, an illustrative valuation is
+\begin{equation}
+V=\sum_{t=1}^{T}\frac{\mathbb E[CF_t]}{(1+r)^t}+\frac{\mathbb E[RV_T]}{(1+r)^T},\qquad P^{DCF}=V/N.
+\label{eq:rightsdcf}
+\end{equation}
+Cash flows occur at year-end, residual proceeds at the end of year five, and all amounts and discount rates use the same nominal USD basis. Expected default losses reduce expected cash flows; a separately justified systematic-risk premium can still enter the discount rate. The same loss should not also be deducted a second time. A risk-free discount rate would instead require risk-adjusted certainty-equivalent cash flows. These examples do not estimate either risk adjustment from market data. Market participants can disagree about these inputs. Disclosure makes disagreement testable and comparable; it does not make one model's estimate the uniquely correct price.
+
+Consider three unlevered, pre-personal-tax examples, with net cash flows after servicing costs. A shop with constant annual net rent of USD 24,000 and a 6\% capitalization rate has a perpetuity benchmark of USD 400,000, or USD 10 for 40,000 units. A rented machine producing USD 30,000 annually for five years, with USD 20,000 residual value and a 10\% discount rate, has a value of USD 126,142.03, or USD 12.6142 for 10,000 units. A patent royalty contract pays 5\% of assumed annual licensee sales of USD 1 million, less USD 10,000 annual administration and enforcement costs, for five years. At a 15\% discount rate and zero terminal value, its USD 40,000 annual net cash flow is worth USD 134,086.20, or USD 13.4086 for 10,000 units. The patent example assumes a valid right and payment obligation throughout the stated period; it is not an empirical success probability for inventions.
+
+The shop perpetuity presumes maintenance and replacement reserves sufficient to sustain constant net income indefinitely; it is not a five-year lease. The machinery case includes residual ownership proceeds, so a token limited to rental receivables would exclude USD 12,418.43 of discounted residual value and be worth USD 113,723.60. The patent example values a specified five-year royalty contract, not all rights in the patent or all possible licenses. WIPO identifies separately attributable income and enforceable rights as valuation prerequisites and describes income-based valuation \citep{wipovaluation}. The assumed royalty and discount rates are not WIPO estimates.
+
+These valuations can be recomputed when verified inputs change. If expected shop net rent falls 10\% and the required rate rises to 7\%, its value becomes USD 308,571.43, a 22.86\% decline. If machine rental income falls 20\%, keeping the residual value and discount rate fixed, value falls to USD 103,397.31, an 18.03\% decline. If licensee sales fall 40\% with the royalty rate and fixed costs unchanged, patent net income falls to USD 20,000 and value halves to USD 67,043.10. A transparent market can reveal such losses sooner; transparency does not prevent them.
+
+For the shop benchmark $V=C/r$, first-order valuation sensitivity is $dV/V\simeq dC/C-dr/r$. The delta-method approximation is
+\begin{equation}
+\operatorname{Var}(V)\simeq\frac{\sigma_C^2}{r^2}+\frac{C^2\sigma_r^2}{r^4}-\frac{2C}{r^3}\operatorname{Cov}(C,r).
+\label{eq:valuationvariance}
+\end{equation}
+The numerical exercise sets the covariance to zero. It measures local model-input uncertainty, not a confidence interval for market prices or a causal audit effect. Suppose measurement error in annual net income has standard deviation USD 2,400 before reconciliation and USD 600 after independent verification. At an unchanged 6\% capitalization rate, the associated value-error standard deviation falls from USD 40,000 to USD 10,000. However, an independent discount-rate uncertainty of 0.005, or 50 basis points, contributes approximately USD 33,333 in either case. Combining the independent errors in quadrature reduces total value uncertainty from approximately USD 52,068 to USD 34,801, or 33.16\%. These are assumed information errors, not measured tokenization benefits. Correlated errors, systematic misreporting and changing discount rates can invalidate that improvement. A conventional audited database could achieve the same information gain, so the incremental token contribution must be separately established.
+
+\input{information_model}
+
+\subsection{From individual claims to ETF-like baskets}
+Standardized rights can be pooled into a transferable investment vehicle, potentially lowering the cost of assembling a diversified portfolio. A tokenized single-shop interest remains a concentrated asset claim. A pooled token is not automatically an exchange-traded fund (ETF). As an institutional reference, the SEC's ETF bulletin describes portfolio ownership, net asset value (NAV), secondary trading, and creation/redemption through authorized participants; its scope excludes some other exchange-traded products \citep{secetf2023}. The SEC's 2019 guide describes specified US registration, listing, disclosure and basket-policy conditions \citep{secetfrule2019}. These sources explain a mechanism and jurisdiction-specific framework, not permission to place arbitrary property deeds or patents in a registered ETF. J.P. Morgan's fund-tokenization analysis likewise conditions functionality on dealing and operating arrangements \citep{jpmmmf2026}.
+
+For holdings $q_i$ valued at $P_i$, cash $C$, liabilities $L$ and outstanding fund units $N_F$, define
+\begin{equation}
+NAV=\frac{\sum_iq_iP_i+C-L}{N_F},\qquad
+\delta_F=\frac{P_F-NAV}{NAV}.
+\label{eq:fundnav}
+\end{equation}
+A hypothetical pool holds USD 40 million of shop claims, USD 25 million of equipment-rental claims and USD 25 million of royalty claims, alongside USD 10 million cash and USD 10 million liabilities. Its net assets are USD 90 million; nine million equal fund units imply NAV of USD 10. Doubling the number of units through a split halves NAV per unit and creates no additional net assets. Asset claims must be consolidated without counting the same ownership or revenue entitlement twice. Fund NAV is not additive to the underlying assets when measuring economy-wide wealth.
+
+This pool is a valuation example, not an ETF-eligible portfolio. If all USD 90 million of non-cash claims are illiquid, their ratio to USD 90 million net assets is 100\%. The SEC liquidity guide describes a 15\% net-asset limit on illiquid acquisitions, with illiquidity assessed using a seven-calendar-day disposal criterion without significant market-value impact \citep{secliquidity}. On that conditional classification the pool does not meet the illustrated acquisition limit; a token wrapper alone does not change the classification. Compliance requires a separate current jurisdiction-specific assessment.
+
+The following arbitrage example is therefore a separate liquid-basket benchmark with the same initial net assets and unit count, not an executable strategy for the shop/patent pool. With unchanged valuations, no issuer-borne transaction costs and a USD 1 million net contribution for 100,000 new units, post-creation NAV is $(90{,}000{,}000+1{,}000{,}000)/(9{,}000{,}000+100{,}000)=10$. Creation fees must cover fund-borne costs to avoid dilution of existing holders.
+
+At a secondary price of USD 10.30, the premium is 3\%. If a participant can actually acquire the corresponding basket, create 100,000 units at NAV and sell them immediately at that price, gross proceeds exceed basket value by USD 30,000. All-in creation, funding and execution costs of 1\% of basket value leave USD 20,000 before unmodeled price and performance risk. Costs of 4\% instead produce a USD 10,000 loss. Symmetric redemption can discipline discounts only when the redemption basket can be delivered and sold. Schematically, a friction band is
+\begin{equation}
+-c_{red}\lesssim\delta_F^{exec}\lesssim c_{create},\qquad\delta_F^{exec}=\frac{P_F-B^{exec}}{B^{exec}},
+\label{eq:arbitrageband}
+\end{equation}
+Here $B^{exec}$ is contemporaneous executable basket value per unit; $\delta_F^{exec}$ equals the reported-NAV premium $\delta_F$ only when that NAV equals executable value.
+Costs are expressed relative to contemporaneous executable basket value. Reported NAV may be stale and cannot simply be substituted for that value. For example, a reported NAV of USD 10 and an executable basket value of USD 10.40 make a USD 10.30 quote a reported 3\% premium but an executable 0.96\% discount; before fees, creation and sale of 100,000 units loses USD 10,000. This is a benchmark for feasible, competitive arbitrage, not a guaranteed price bound. Stale appraisals, position constraints, unavailable short sales or suspended redemptions can sustain deviations. Trading a fund token around the clock cannot make a shop sale or a disputed patent royalty settle continuously.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig11_fund_formation.pdf}
+\caption{Two distinct illustrations: an illiquid claim pool for NAV accounting, and a separately assumed liquid basket for creation arbitrage. At a 3 percent premium, 1 percent all-in costs leave USD 20,000, whereas 4 percent costs produce a USD 10,000 loss. These are not observed arbitrage returns; basket acquisition, creation and execution at the stated price are assumed.}\label{fig:fund}
+\end{figure}
+
+
+Pooling can reduce idiosyncratic exposure when returns are imperfectly correlated. For portfolio weights $\mathbf w$ and return covariance matrix $\Sigma$, $\sigma_F^2=\mathbf w^\top\Sigma\mathbf w$. With equal weights, equal individual volatility $\sigma$ and pairwise correlation $\rho$, this becomes
+\begin{equation}
+\sigma_F^2=\sigma^2\left[\rho+\frac{1-\rho}{n}\right].
+\label{eq:poolrisk}
+\end{equation}
+At $\sigma=20\%$, $n=25$ and $\rho=0.25$, portfolio volatility is 10.58\%; at $\rho=0.80$ it is 17.98\%. At $\rho=1$, diversification does not reduce volatility. This is a separate equal-weight, unlevered return example, not the risk estimate of the preceding unequal-weight pool with liabilities. For $n>1$, an equicorrelation matrix requires $-1/(n-1)\leq\rho\leq1$. These examples exclude leverage and liquidity risk and do not estimate actual cross-asset correlations. A common valuation model can also hide correlation when appraisals update infrequently. For hard-to-sell assets, a closed-end or periodically redeemable structure may better match liquidity than a promise of immediate NAV redemption; the appropriate legal form requires separate assessment.
+
+\subsection{A testable reduction in unilateral price-setting power}
+Ownership fragmentation can improve access without creating competition in the underlying product. A tokenized patent may retain the exclusion rights of the original patent holder; a tokenized shop in a scarce location still has scarce space. For a single-product, profit-maximizing seller with differentiable downward-sloping demand, positive marginal cost and an interior optimum, the Lerner condition follows from $p(Q)+Qp'(Q)=c$. The resulting benchmark, $(p-c)/p=1/|\varepsilon_D|$, depends on product-demand elasticity, not the number of tokens issued. Token holders can collectively maintain the same licensing price. Competition among claims and competition among the goods or services generating their income must therefore be distinguished.
+
+A useful diagnostic of ownership concentration is $H=\sum_js_j^2$ over independently controlled beneficial owners. One owner gives $H=1$; 100 independent equal owners give $H=0.01$. One owner holding 90\% and 100 others sharing 10\% gives $H=0.8101$, despite 101 recorded holders. Wallet counts do not establish independent control. This is an ownership-concentration index, not a product-market HHI or a calibrated measure of pricing power; no antitrust threshold is inferred from it. Concentration, available float, effective spreads, trade depth, related-party activity, valuation revisions and dispute resolution should be measured jointly. Tokenization can make the owner's valuation contestable and the evidence auditable when entry, truthful reporting and independent enforcement are credible. The stronger claim that it necessarily eliminates individual price power is rejected by the same model: restricted float, coordinated control and limited substitutes can preserve that power.

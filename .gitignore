@@ -15,6 +15,10 @@ __pycache__/
 *.toc
 
 # Third-party full reports and webpage copies remain local, outside the public package.
-resources/**/*.pdf
-resources/**/*.html
-resources/**/*.txt
+supporting-information/resources/**/*.pdf
+supporting-information/resources/**/*.html
+supporting-information/resources/**/*.txt
+
+# Manuscript build artifacts; reader-facing PDFs are published under papers/.
+/supporting-information/manuscript/main.pdf
+/supporting-information/manuscript/*/main.pdf

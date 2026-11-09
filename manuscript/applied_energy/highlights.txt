@@ -1,5 +1,0 @@
-- LLM inference priced 8 to 370 times the cost of its embodied electricity
-- Newly issued Bitcoin is priced within about 20% of electricity cost
-- Energy anchor stabilises AI prices only under a low-volatility power index
-- An energy-anchored token passes AI efficiency gains to users by design
-- Electricity is 2.7-4.8% of LLM training cost at DeepSeek-V3 scale

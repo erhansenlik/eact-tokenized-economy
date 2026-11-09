@@ -1,0 +1,35 @@
+\subsection{Bilginin birleştirilmesi, ortak hatalar ve fiyat keşfinin sınırları}
+\label{sec:information}
+Değerleme savı, daha çok tokenın fiyatı doğru yaptığı varsayımı yerine açıklamayı bilgiye bağlayan mekanizma gerektirir. Belirsiz dönem sonu ödemesi $V\sim\mathcal N(\mu_0,\sigma_0^2)$ olan tek hak ele alınsın. Değerler ortak indirgenmiş para birimindedir; risksiz iskonto katsayısı bire normalize edilmiştir. $V$ koşulunda bağımsız gözlemler $y_j=V+u_j$ olsun; $u_j\sim\mathcal N(0,\sigma_u^2)$ ve $m\geq1$ gerçekten bağımsız gözlem sayısıdır. Gözlem, doğrulanmış kira kaydı veya bağımsız değerlendirme olabilir; cüzdan ya da işlem sayısı değildir. Sonsal ortalama değerleme ölçütü ve hata varyansı şöyledir:
+\begin{equation}
+\widehat V_m=\frac{\mu_0/\sigma_0^2+m\bar y/\sigma_u^2}{1/\sigma_0^2+m/\sigma_u^2},\qquad
+s_m^2=\left(\frac{1}{\sigma_0^2}+\frac{m}{\sigma_u^2}\right)^{-1}.
+\label{eq:information}
+\end{equation}
+Gauss ödeme dağılımı yerel bir yaklaşımdır ve negatif değerlere izin verir; sınırlı sorumlu bir hakkın tam ödeme dağılımı değildir. Bu, Gauss varsayımları altında ortalama karesel hatayı en aza indiren ölçüttür; borsa fiyatının $\widehat V_m$'ye eşit olduğunu ileri süren denge teoremi değildir. Risk primleri, stratejik emirler, envanter kısıtları ve bilgi edinme teşvikleri dışlanmıştır. Standart Bayes özdeşliği yapı taşı olarak kullanılır; yeni teorem olduğu iddia edilmez.
+
+\textbf{Önerme 1 (koşullu bilgi iyileşmesi).} Önsel dağılım ve sinyal bağımsızlığı sabitken daha fazla bağımsız gözlem sonsal varyansı düşürür; gözlem hassasiyetinin artması da varyansı azaltır. Karşılaştırmalı statik için $m$ sürekli kabul edildiğinde:
+\begin{equation}
+\frac{\partial s_m^2}{\partial m}=-\frac{s_m^4}{\sigma_u^2}<0,\qquad
+\frac{\partial s_m^2}{\partial\sigma_u^2}=\frac{m s_m^4}{(\sigma_u^2)^2}>0.
+\label{eq:informationstatics}
+\end{equation}
+\emph{Türetim.} Gauss önselinin koşullu Gauss olabilirliğiyle çarpılıp tam kareye tamamlanması denklem~\eqref{eq:information}'ı; hassasiyet tersinin türevi denklem~\eqref{eq:informationstatics}'i verir. Dolayısıyla sonuç kayıt teknolojisinden değil bilgi içeriğinden doğar. Geleneksel ve tokenlaştırılmış düzenlemeler aynı maliyetle aynı gözlemleri sağlıyorsa sonsal ölçütleri çakışır.
+
+Yatırımcılar aynı yapay zekâ modelini, aynı ekspertizi veya aynı doğrulanmamış veri kaynağını kullandığında bağımsızlık iktisaden kısıtlayıcıdır. Bunun yerine $y_j=V+b+u_j$ olsun; ortak hata $b\sim\mathcal N(0,\sigma_b^2)$, $V$'den ve birbirinden bağımsız $u_j$'lerden bağımsızdır. Ortalama gözlemin gürültü varyansı $z_m=\sigma_b^2+\sigma_u^2/m$ olur ve $\sigma_b>0$ için:
+\begin{equation}
+s_{m,b}^2=\left(\frac{1}{\sigma_0^2}+\frac{1}{z_m}\right)^{-1},\qquad
+\lim_{m\to\infty}s_{m,b}^2=\left(\frac{1}{\sigma_0^2}+\frac{1}{\sigma_b^2}\right)^{-1}>0
+\label{eq:commonerror}
+\end{equation}
+Diğer sinyal farkları $V$ hakkında bilgi taşımadığından ortalama yeterli istatistiktir. Ortak bileşen, bağımsız ortalama almanın değerleme belirsizliğini sıfırlamasını engeller. Sıfırdan farklı sistematik yanlılık bu sıfır ortalamalı modelin dışındadır; bildirilen dağılım dar olsa bile kalıcı yanlış değerleme yaratabilir.
+
+Varsayımsal 100,000 dolar önsel standart sapma ve 80,000 dolar bireysel gözlem hatasında sonsal standart sapma tek gözlemde 62,469.50 dolardan dört gözlemde 37,139.07, 25 gözlemde 15,799.05 dolara düşer. 40,000 dolar ortak hata eklenince 25 gözlemde 39,565.79 dolar ve limitte 37,139.07 dolar taban kalır. Dört gözlemde bireysel hatanın yarıya, 40,000 dolara düşmesi ortak hata yokken 19,611.61 dolar; ortak bileşen değişmezken 40,824.83 dolar verir. Bunlar tokenizasyon veya yapay zekâ performansı tahminleri değil duyarlılık hesaplarıdır. Üretilen tablo karşılaştırmadaki bütün birleşimleri içerir.
+
+\input{information_table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig12_information_precision_tr.pdf}
+\caption{Tanımlanan Gauss ölçütünde sonsal değerleme belirsizliği. Bağımsız bilgi hatayı azaltabilir; ortak hata pozitif taban bırakır. Eğriler gözlenmiş piyasa fiyatı doğruluğu değil analitik duyarlılıklardır.}\label{fig:information}
+\end{figure}
+
+Bu ayrım ölçülebilir hipotez üretir: tokenizasyon değerleme bilgisini ancak aynı ölçüde denetlenmiş geleneksel sisteme göre bağımsız doğrulanmış bilgiyi artırır veya hatasını azaltırsa iyileştirir. Ek cüzdan saymak bu hipotezi sınamaz. İkinci hipotez, ortak yapay zekâ girdilerine bağımlılığın katılımın marjinal bilgi yararını zayıflatmasıdır. İkisi de yalnız ekspertizleri deftere yazmaktan çıkmaz. \citet{grossman1980}'in gösterdiği gibi maliyetli bilgi dengelerinde fiyatlar bilgiyi tam yansıtmayabilir; buradaki ölçüt, edinim maliyetlerini ve bilgili katılımcı girişini bilinçli olarak içselleştirmez.

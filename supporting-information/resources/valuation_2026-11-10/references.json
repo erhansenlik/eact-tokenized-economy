@@ -1,0 +1,62 @@
+[
+  {
+    "key": "secetf2023",
+    "institution": "U.S. Securities and Exchange Commission",
+    "title": "Updated Investor Bulletin: Exchange-Traded Funds (ETFs)",
+    "published": "2023-02-23",
+    "retrieved": "2026-11-10",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24",
+    "use": "NAV, portfolio claims, creation/redemption and defined ETF scope; not evidence for arbitrary physical-asset ETF eligibility"
+  },
+  {
+    "key": "secetfrule2019",
+    "institution": "U.S. Securities and Exchange Commission",
+    "title": "Exchange-Traded Funds: A Small Entity Compliance Guide",
+    "published": "2019-12-06",
+    "retrieved": "2026-11-10",
+    "url": "https://www.sec.gov/investment/exchange-traded-funds-small-entity-compliance-guide",
+    "use": "Historical US mechanism and disclosure/basket conditions; not a complete current legal opinion"
+  },
+  {
+    "key": "ifrs13",
+    "title": "IFRS 13 Fair Value Measurement",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/",
+    "retrieved": "2026-11-10",
+    "use": "Measurement-date market-participant exit-price framework; not certification of a valuation"
+  },
+  {
+    "key": "wipovaluation",
+    "title": "Valuing Intellectual Property Assets",
+    "url": "https://www.wipo.int/en/web/business/ip-valuation",
+    "retrieved": "2026-11-10",
+    "use": "Identifiable enforceable rights and income method; does not calibrate the assumed royalty or discount rates"
+  },
+  {
+    "key": "secliquidity",
+    "title": "Investment Company Liquidity Risk Management Programs",
+    "url": "https://www.sec.gov/files/secg-liquidity.htm",
+    "retrieved": "2026-11-10",
+    "use": "Historical US liquidity framework and 15% acquisition limit; conditional example, not a universal ETF rule"
+  },
+  {
+    "key": "grossman1980",
+    "title": "On the Impossibility of Informationally Efficient Markets",
+    "url": "https://www.pims.math.ca/files/Grossman_Stiglitz1980.pdf",
+    "retrieved": "2026-11-10",
+    "use": "Costly-information incentives; the paper does not claim its Gaussian benchmark reproduces this equilibrium"
+  },
+  {
+    "key": "conghe2019",
+    "title": "Blockchain Disruption and Smart Contracts",
+    "url": "https://www.linwilliamcong.com/_files/ugd/555f73_87741bcee6444fa9ba8a524b86fb36b1.pdf",
+    "retrieved": "2026-11-10",
+    "use": "Author copy of published RFS article, DOI 10.1093/rfs/hhz007; contracting possibilities, information, entry and collusion"
+  },
+  {
+    "key": "congliwang2021",
+    "title": "Tokenomics: Dynamic Adoption and Valuation",
+    "url": "https://nengwang-economics.com/publications/papers/Cong_Li_Wang_RFS_2020_authorcopy.pdf",
+    "retrieved": "2026-11-10",
+    "use": "2020 advance author copy reviewed; final 2021 RFS 34(3),1105-1155, DOI 10.1093/rfs/hhaa089. Platform adoption valuation differs from cash-flow claim DCF"
+  }
+]
