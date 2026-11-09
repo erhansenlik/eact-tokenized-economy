@@ -88,6 +88,13 @@ Labour and production costs require another distinction. A cost is an accounting
 
 A standardized production-cost claim can consequently be indexed to a disclosed basket of energy, materials, contracted labour, logistics and capital services. Such an index can support procurement and hedging. Its economic usefulness depends on basis risk: the indexed basket must track the purchaser's actual costs. Universal denomination in one token would otherwise conceal the differences that prices need to communicate across locations, sectors and service qualities.
 
+Figure~\ref{fig:claims} separates the physical resource, the enforceable claim and its digital record. Performance verification precedes settlement and delivery; transferability does not relax the underlying capacity constraint.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig6_claims_process.pdf}
+\caption{Schematic claim lifecycle. The arrows describe a proposed contractual workflow, not a measured causal effect. Rights, eligibility, custody and capacity must be verified before the obligation is exercised.}\label{fig:claims}
+\end{figure}
+
 \subsection{Functional gains and measurement}
 The proposed infrastructure should be judged by completed tasks. Relevant outcomes include the time required to transfer collateral, the proportion of trades settling on schedule, the cost of processing a distribution, the minimum economical order and the time needed to switch provider. Smart-contract execution counts as useful automation only when the resulting payment or asset transfer is correct and final under the applicable arrangement.
 
@@ -197,6 +204,13 @@ This denomination is physically interpretable, but a kilowatt-hour does not guar
 
 For example, under an assumed standard workload consuming 0.00031 kWh, $E_0=1$ kWh implies a debit of 0.00031 EACT. At an assumed index of USD 0.10/kWh and overhead multiplier $1+\mu=20$, one EACT costs USD 2 and the request costs USD 0.00062. If measured energy falls 30\% with quality unchanged, the debit becomes 0.000217 EACT and the bill USD 0.000434, provided the index and multiplier are unchanged. This numerical example illustrates the contract; it is not a measurement of a named commercial model.
 
+Figure~\ref{fig:billing} traces the illustrative EACT request from service specification through metering to the customer bill. The comparison holds service quality, the electricity index and the overhead multiplier fixed.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig7_eact_billing.pdf}
+\caption{Illustrative EACT billing and efficiency transmission. The 30 percent bill reduction follows the specified indexed contract; it is not an estimate of a 30 percent reduction in full production cost.}\label{fig:billing}
+\end{figure}
+
 \subsection{The condition for efficiency pass-through}
 Equation~\eqref{eq:eact} passes a reduction in energy intensity through to the customer only when the billing rule updates $e$ and does not offset the saving through $c$ or $\mu$. With a fixed multiplier, the entire indexed overhead component falls with energy use. Hardware amortization and labour need not fall at that rate. A provider may therefore be unable to honour a fixed multiplier indefinitely.
 
@@ -299,6 +313,13 @@ NB_c^{T|D}=M_c\left(\eta a i\frac{\Delta d}{365}-\kappa\right),
 \end{equation}
 Here $T|D$ denotes a tokenized design relative to a digital comparator. With assumed $\eta=0.25$, the world gross token-specific equivalent falls to USD 667.89 million, and T\"urkiye's to USD 9.92 million, before costs. At an assumed annual cost of five basis points of the entire import baseline, $\kappa=0.0005$, the required time saving is 36.5 days. Counting all digitalization benefits instead, $\eta=1$, lowers the threshold to 9.125 days. A two-day saving fails either cost hurdle. The example does not establish that actual costs equal five basis points; it shows why the comparator, scale and cost denominator are decisive. As $\eta$ approaches zero, no positive implementation cost can be justified by this channel alone.
 
+Figure~\ref{fig:inventory} distinguishes the observed import flow, released capital stock and annual financing equivalent. The country bars show that only an assumed fraction of the gross benefit is additional to conventional digitalization.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig8_inventory_transmission.pdf}
+\caption{World and country inventory-financing calculations from World Bank 2023 import baselines. The darker bars are contained within the gross equivalents and must not be added to them. All improvement parameters are assumptions, and implementation costs are excluded.}\label{fig:inventory}
+\end{figure}
+
 \subsection{Fuel prices, crude-oil claims and heterogeneous country effects}
 The World Bank fuel-share indicators are based on SITC section 3, covering mineral fuels, lubricants and related materials. They are broader than crude oil and cannot be relabelled as petroleum shares \citep{wbfuel2026}. For a uniform hypothetical fuel-price increase $\delta=20\%$, with all other prices and quantities fixed, the first-order import-basket price change is $\delta f_c^M$ and the export-basket change is $\delta f_c^X$. The associated fixed-basket terms-of-trade change is
 \begin{equation}
@@ -344,6 +365,13 @@ Column sums are below one and baseline primary-cost shares equal one minus those
 
 \input{network_table}
 The inverse captures propagation under fixed techniques and full cost pass-through. It does not identify substitution, capacity expansion, markups or endogenous demand. AI-driven changes in production methods would also change $A$, while route disruption can reduce feasible quantities regardless of the price solution. Those extensions belong in a calibrated multi-regional model; the available macro indicators do not identify them. The present calculation establishes a consistent accounting route from contractual savings to international production prices without presenting an uncalibrated model as a world forecast.
+
+Figure~\ref{fig:network} displays the assumed input matrix beside the resulting direct and propagated price reductions. Rows identify supplying sectors and columns identify purchasers, making the direction of intermediate-input transmission explicit.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig9_network_prices.pdf}
+\caption{Assumed production network and calculated price responses. Network reductions already include direct effects; the bars are comparisons, not additive components. No country multiplier is estimated from this illustrative matrix.}\label{fig:network}
+\end{figure}
 
 \section{Implications for a liberal market economy}
 \subsection{Competition and access}
@@ -399,6 +427,13 @@ For two equal-sized groups with initial income $y_H>y_L>0$ and per-household ben
 \label{eq:relative}
 \end{equation}
 The equivalence follows by cross-multiplication. It distinguishes absolute improvement from reduced relative inequality. The highest-to-lowest income-equivalent ratio falls from 15 to approximately 14.37 in the broad case, but rises to approximately 15.13 in the concentrated case. This is a ratio of group averages, not a Gini coefficient or a measurement of wealth inequality.
+
+Figure~\ref{fig:distribution} connects the distributable surplus to household benefits through compensation, consumer prices, net capital income and tax-financed transfers. Both scenarios distribute the same aggregate amount before transition losses.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{fig10_welfare_channels.pdf}
+\caption{Channels and household incidence of an assumed USD 1 billion annual surplus. Each quintile contains 200,000 households. Tax-financed transfers are deducted from gross capital income before distribution, avoiding double counting; plotted benefits exclude the subsequent transition-loss stress case.}\label{fig:distribution}
+\end{figure}
 
 \subsection{Comparative statics: prices, ownership and transition losses}
 The two cases change several channels simultaneously. A single-channel comparison is more informative about mechanism. Reallocate 10\% of $S$ from net capital income to consumer price benefits while holding all incidence weights fixed. The bottom group's gain changes by $0.10S(0.15-0)=\$15$ million, or USD 75 per household; the top group's gain changes by $0.10S(0.25-0.80)=-\$55$ million, or USD -275 per household. Total surplus is unchanged. Greater price transmission alters its distribution through who consumes the cheaper services.
@@ -463,7 +498,7 @@ Broadly shared welfare is a further outcome to establish, rather than an implica
 The institutional evidence points towards a selective research and implementation programme. World Bank and United Nations statistics establish the scale and heterogeneity of the economic setting; J.P. Morgan's reports document operational possibilities and institutional requirements; BIS and FSB analyses identify liquidity and stability constraints. None substitutes for a controlled comparison of otherwise similar arrangements. The next step is to measure additional cost savings, delivery reliability and distributional incidence in bounded applications, using conventional digital systems as comparators. The central proposition is falsifiable: where tokenization adds no enforceable functionality or resource saving beyond that comparator, the model attributes no additional resource surplus to it, and its additional costs reduce net surplus. Where the measured savings survive those tests and reach the users bearing the costs, tokenized claims can serve as useful infrastructure for AI-led production and international exchange.
 
 \section*{Reproducibility and declarations}
-The calculations, scenario inputs, tests and archived source records accompany this paper at \url{https://github.com/erhansenlik/eact-tokenized-economy} (private research access). Run \texttt{python3 reproduce.py} from the repository root; \texttt{python3 reproduce.py -{}-pdf} also compiles the manuscripts when LaTeX is installed. Source observations retain publication dates and retrieval metadata. Third-party documents remain subject to their own terms.
+The calculations, scenario inputs, tests and source metadata accompany this paper at \url{https://github.com/erhansenlik/eact-tokenized-economy} (public research repository). Run \texttt{python3 reproduce.py} from the repository root; \texttt{python3 reproduce.py -{}-pdf} also compiles the manuscripts when LaTeX is installed. Source observations retain publication dates and retrieval metadata. Third-party full reports and webpage copies are not redistributed in the public package; their original URLs and reviewed-copy checksums are retained. Numerical inputs needed for replication remain included.
 
 Claude and OpenAI Codex assisted with research support, code and manuscript preparation. This document is a research manuscript, not a report of a deployed token or a journal-accepted article. The author must review the final text and supply funding and competing-interest declarations before journal submission. No absence of funding or conflicts is assumed.
 

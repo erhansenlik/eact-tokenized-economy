@@ -13,3 +13,8 @@ __pycache__/
 *.log
 *.out
 *.toc
+
+# Third-party full reports and webpage copies remain local, outside the public package.
+resources/**/*.pdf
+resources/**/*.html
+resources/**/*.txt

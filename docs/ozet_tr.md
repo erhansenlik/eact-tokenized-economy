@@ -43,3 +43,7 @@ BM Comtrade temelli yakıt paylarıyla kurulan sabit miktarlı %20 yakıt fiyat 
 Üretim sepeti örneğinde yarı yarıya benimseme, yapay zekâ ve sözleşme süreçlerindeki iyileşmelerle net birim maliyeti %3,10 düşürür; %60 fiyat aktarımıyla müşteri fiyatı %1,86 azalır. İthal girdi payı %40 iken kurda %10 değer kaybı bu tasarrufu tersine çevirir. Ayrıca enerji, lojistik ve imalat arasındaki girdi-çıktı aktarımı matematiksel olarak çözüldü. Matris varsayımsaldır; ülke verileriyle kalibre edilmiş dünya ekonomisi modeli gibi gösterilmedi.
 
 J.P. Morgan'ın Project EPIC ve 2026 tarihli para piyasası fonu tokenizasyon raporu, kimlik, gizlilik, teminat hareketi ve operasyonel koşullar bakımından kullanıldı. Kinexys'in açıkladığı işlem hacimleri ekonomik refah veya tokenlaştırılmış varlık stoku sayılmadı. Makalenin sonucu, verimli bir dijital sisteme kıyasla ek faydayı, fiziksel teslimatı ve kazancın hanelere geçişini sınayan bir ekonomik değerlendirme üzerine yeniden yazıldı.
+
+## Şematik anlatım
+
+Görselli sürümde hakların fiziksel varlıktan teslimata geçişi, EACT ölçüm ve faturalaması, ithalatın stok-finansman hesabına dönüşümü, sektörler arası fiyat aktarımı ve refahın hanelere dağılımı beş yeni şekille açıklanır. Önceki kâr duyarlılığı grafiğiyle birlikte altı şekil vardır. Şekiller ilgili denklemlere ve hesap tablolarına bağlanmıştır. Üçüncü taraf raporların tam kopyaları yerel arşivde tutulmuş, açık yayın paketinde kaynak bağlantıları ve yeniden üretim verileri bırakılmıştır.

@@ -6,6 +6,8 @@ Research on energy-denominated AI compute, continuous trading, asset tokenizatio
 
 ## Read the paper
 
+The illustrated edition includes five explanatory figures in addition to the original profit-sensitivity plot: claim lifecycle, EACT billing, inventory financing, input-output transmission and household incidence. Vector PDF and high-resolution PNG versions are in `manuscript/figures/`.
+
 - [Main paper (PDF)](manuscript/tokenized_economy/main.pdf): *Energy-anchored compute and tokenized resource claims: artificial intelligence, global production and shared welfare*.
 - [Editable LaTeX](manuscript/tokenized_economy/main.tex) and [references](manuscript/tokenized_economy/references.bib).
 - [Evidence ledger](docs/evidence_ledger.md): observations, assumptions, source locations and limits.
@@ -63,13 +65,14 @@ python code/08_manuscript_tables.py
 
 - `code/01` to `06`: archived rolling model prices, energy-price panel, figures, summary statistics, training-cost benchmark and pricing simulation.
 - `code/07_market_economics.py`: venue accounts, sensitivity figure, AI demand/capacity and task-cost growth scenarios.
+- `code/10_explanatory_figures.py`: reproducible process diagrams and data-linked explanatory figures.
 - `code/09_global_economy.py`: official 2023 country baselines, inventory financing, fuel-price exposure, productivity sensitivity and an illustrative input-output price model.
 - `code/08_manuscript_tables.py`: tables generated from CSV results, including corrected legacy simulation results.
 - `data/`: derived results and the historical CBECI input.
 - `manuscript/tokenized_economy/`: primary integrated paper.
 - `manuscript/applied_energy/`, `tfsc/`, `fgcs/`: earlier energy-study journal drafts, rebuilt with calculation corrections. Their editorial placeholders remain visible; they are not submission-ready substitutes for the main paper.
 - `manuscript/main.tex`, `Claude outputs/`: historical drafts retained for provenance.
-- `resources/market_structure_2026-11-10/`: primary sources, extracted text and SHA-256 source manifest for the expansion.
+- `resources/market_structure_2026-11-10/`: source URLs and SHA-256 manifest for the expansion; full reports retained only in the local archive.
 - `resources/snapshots/`: earlier price, energy and model snapshots.
 - `tests/`: calculation invariants, clearing equality, data integrity and source-copy checks.
 
@@ -77,6 +80,10 @@ python code/08_manuscript_tables.py
 
 The project does not issue tokens, operate an exchange, trade assets or deploy a billing service. An EACT is a proposed service contract, not a claim that energy determines every asset's fair value. Universal tokenization is treated as a design ambition subject to the rights and obligations of each asset.
 
-This private research repository includes third-party source copies. Those sources retain their original terms; inclusion does not grant a right to redistribute them publicly. No blanket open-source or document licence is asserted. Public release requires a source-rights review and the author's choice of licence.
+Third-party sources retain their original terms. Full report and webpage copies are excluded from this public distribution. Public availability does not assert a blanket open-source or document licence.
 
 The main text and calculations are complete as an analytical research manuscript. Journal submission still requires the author's final review and funding/competing-interest declarations. There is no journal acceptance, independent peer review, live EACT pilot or causal validation of the scenario assumptions.
+
+## Public source distribution
+
+Full third-party report PDFs, extracted report text and webpage copies are excluded from the public repository and its published branch history. The reviewed private archive is retained locally. Citations, original URLs, source checksums and numerical replication inputs remain available. No blanket license is asserted over third-party material. Source tests validate manifest structure and check full-copy hashes when those optional local files exist; all numerical inputs required by the calculations are still required. Historical validation records describe the earlier private archive and are superseded by this publication note for distribution scope.

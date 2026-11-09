@@ -32,3 +32,9 @@ The main article now includes an integrated resource-cost and surplus framework,
 - UNCTAD's full/chapter PDF requests failed; the official report webpage was consulted through search and its official TrainForTrade summary was archived. No local full-report review is claimed.
 
 The unchanged historical analysis was not rerun through the entire pipeline for this revision; the new dependency sequence, affected scenario scripts, all ten tests and primary-PDF build were executed. The country effects are conditional sensitivities, not causal estimates or a calibrated world general-equilibrium forecast. No live rights issuance, physical inventory audit, wage survey or institutional pilot was performed.
+
+## Illustrated public edition, version 1.2.0
+
+Five original explanatory figures were added to the existing profit-sensitivity figure: claim lifecycle, EACT metering and billing, country inventory-financing transmission, the illustrative input-output matrix and price response, and household incidence. They are supplied as vector PDF and PNG, with numbered captions and in-text references. The primary manuscript compiles to 29 pages without undefined references or overfull boxes. Figure generation checks the stock/flow incremental relationship, matrix solution and distribution budget against the CSV outputs. All ten unit tests pass.
+
+Full third-party PDFs, extracted report text and webpage copies are excluded from the public branch, including its published history. A local archive and complete Git bundle preserve the private research materials before history filtering. Original URLs, reviewed-copy hashes and numerical replication inputs remain public. Tests require the numerical inputs and validate manifest metadata; they validate optional full-source copies only when present. The previously recorded private-archive checks remain historical evidence of source review.

@@ -57,7 +57,10 @@ class EconomicsTests(unittest.TestCase):
         verified=[r for r in records if r['status'].startswith('archived;')]
         self.assertGreaterEqual(len(verified),12)
         for row in verified:
-            self.assertEqual(hashlib.sha256((root/row['file']).read_bytes()).hexdigest(),row['sha256'])
+            self.assertEqual(len(row['sha256']),64)
+            self.assertTrue(row['url'].startswith('https://'))
+            if (root/row['file']).exists():
+                self.assertEqual(hashlib.sha256((root/row['file']).read_bytes()).hexdigest(),row['sha256'])
     def test_panel_integrity(self):
         p=pd.read_csv(BASE/'data/daily_panel.csv')
         self.assertEqual(len(p),365); self.assertFalse(p.date.duplicated().any())

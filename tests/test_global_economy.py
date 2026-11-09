@@ -34,7 +34,10 @@ class GlobalEconomyTests(unittest.TestCase):
         r=m.SOURCE
         for row in json.loads((r/'sources.json').read_text()):
             if row['status'].startswith('verified'):
-                self.assertEqual(hashlib.sha256((r/row['file']).read_bytes()).hexdigest(),row['sha256'])
+                self.assertEqual(len(row['sha256']),64)
+                self.assertTrue(row['url'].startswith('https://'))
+                if (r/row['file']).exists():
+                    self.assertEqual(hashlib.sha256((r/row['file']).read_bytes()).hexdigest(),row['sha256'])
         for c in [156,842]:
             d=json.loads((r/f'un_oil_{c}.json').read_text())['data']
             self.assertEqual({x['flowCode'] for x in d},{'M','X'})
