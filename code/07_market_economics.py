@@ -37,9 +37,40 @@ def growth(exposure, adoption, saving, implementation):
     return exposure * adoption * saving - implementation
 
 
+def service_surplus(capacity=math.inf):
+    """Illustrative USD/year surplus; efficient allocation under a capacity cap."""
+    q, revenue_ratio = ai_demand(.7, 1.5, capacity)
+    consumer = 1e6 * (3 * (q ** (1/3) - 1) - (.7*q - 1))
+    producer = 1e6 * ((.7-.42)*q - (1-.6)) - 50000
+    resource = 1e6 * (3*(q**(1/3)-1) - (.42*q-.6)) - 50000
+    return dict(capacity='Unconstrained' if math.isinf(capacity) else f'{capacity}x',
+                quantity_ratio=q, revenue_ratio=revenue_ratio,
+                consumer_gain_USD=consumer, producer_gain_USD=producer,
+                total_surplus_USD=resource)
+
+
+def welfare():
+    """Separate incidence exercise; channel weights are assumptions, not estimates."""
+    wages=np.array([.10,.15,.20,.25,.30]); consumption=np.array([.15,.18,.20,.22,.25])
+    capital=np.array([0,.01,.04,.15,.80]); transfers=np.array([.40,.30,.20,.10,0])
+    incomes=np.array([12000,24000,40000,70000,180000])
+    rows=[]
+    for name,w,c,profit,tax in [('Broad diffusion',.3,.4,.3,.1),('Concentrated',.1,.1,.8,0)]:
+        gains=1e9*(w*wages+c*consumption+(profit-tax)*capital+tax*transfers)
+        for j,gain in enumerate(gains):
+            per=gain/200000
+            rows.append(dict(scenario=name,quintile=j+1,baseline_income_USD=incomes[j],
+                             benefit_USD=gain,benefit_per_household_USD=per,
+                             income_equivalent_gain_pct=100*per/incomes[j],
+                             benefit_share_pct=gain/1e7))
+    return pd.DataFrame(rows)
+
+
 def main():
     data = BASE/'data'; figures = BASE/'manuscript'/'figures'
     data.mkdir(exist_ok=True); figures.mkdir(exist_ok=True)
+    welfare().to_csv(data/'table_welfare.csv',index=False)
+    pd.DataFrame([service_surplus(),service_surplus(1.2)]).to_csv(data/'table_service_surplus.csv',index=False)
     assumptions = [('Downside', .02, 10e9, .5, .7, 15e6),
                    ('Central', .25, 50e9, 2., .8, 8e6),
                    ('Expansion', .35, 100e9, 2., .9, 6e6)]

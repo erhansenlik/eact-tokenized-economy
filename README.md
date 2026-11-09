@@ -2,11 +2,11 @@
 
 **Author: Erhan Şenlik**
 
-Research on energy-denominated AI compute, continuous trading, asset tokenization and their effects on competition, pricing, revenue and economic growth. The package contains a complete analytical manuscript, reproducible scenario calculations and an earlier energy-pricing study.
+Research on energy-denominated AI compute, continuous trading, asset tokenization and their effects on competition, pricing, revenue, economic growth and household welfare. The package contains a complete analytical manuscript, reproducible scenario calculations and an earlier energy-pricing study.
 
 ## Read the paper
 
-- [Main paper (PDF)](manuscript/tokenized_economy/main.pdf): *Energy-anchored compute in a tokenized economy: continuous markets, artificial intelligence and the conditions for growth*.
+- [Main paper (PDF)](manuscript/tokenized_economy/main.pdf): *Energy-anchored compute in a tokenized economy: continuous markets, artificial intelligence and the conditions for growth and shared welfare*.
 - [Editable LaTeX](manuscript/tokenized_economy/main.tex) and [references](manuscript/tokenized_economy/references.bib).
 - [Evidence ledger](docs/evidence_ledger.md): observations, assumptions, source locations and limits.
 - [Turkish summary](docs/ozet_tr.md).
@@ -25,6 +25,8 @@ Evidence cutoff: **10 November 2026**. Numerical market and growth scenarios are
 | AI revenue after a 30% price cut, elasticity 1.5 | +19.5% | Unconstrained capacity |
 | Same AI price cut with capacity capped at 1.2× | −16% | Supply limits the demand response |
 | Central task-cost scenario | +1.2% output level | Approximately 0.119% annual equivalent over ten years |
+
+The expanded paper derives producer and consumer surplus from a common demand-and-cost model, then uses a separate household-incidence model to distinguish aggregate gains from broad welfare improvements. In the two illustrative distribution cases, the bottom income quintile receives 13% or 2.5% of the same total surplus. These are assumed scenarios, not country estimates.
 
 ## Reproduce
 

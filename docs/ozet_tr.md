@@ -19,3 +19,13 @@ Daha düşük katılım ve işlem maliyetleri rekabeti ve gönüllü alışveri�
 Borsa geliri, hizmet sağlayıcı kârı, token fiyatı ve toplumun elde ettiği ekonomik fayda ayrı sonuçlardır. İşlem sayısının artması tek başına refah artışı değildir. Daha ucuz yapay zekâ, daha çok kullanım yoluyla toplam enerji tüketimini de artırabilir.
 
 Ana metin akademik İngilizce hazırlanmıştır. Kurumsal duyurular ve araştırma bulguları, varsayımsal hesaplardan ayrılmıştır. PDF, hesap tabloları ve kaynak kayıtları aynı proje içinde bulunmaktadır. Dergiye gönderimden önce yazarın son incelemesi ile finansman ve çıkar çatışması beyanları gereklidir.
+
+## Refahın geniş kesimlere yayılması
+
+Genişletilmiş makale, kaynak tasarrufu, fiyatlara yansıma, kapasite ve hanehalkı dağılımını birbirine bağlayan bir analitik çerçeve kullanır. Zenginlerin servet artışının kendiliğinden topluma yayılacağını varsaymaz. Ücretler, tüketici fiyatları, sermaye sahipliği ve kamuya aktarılan gelir ayrı kanallardır; aynı kazanç iki kere sayılmaz.
+
+Bir milyon haneye ilişkin varsayımsal örnekte yıllık net üretkenlik kazancı 1 milyar dolardır. Fiyatlara ve ücretlere güçlü aktarım bulunan durumda en düşük gelirli beşte birlik grubun payı %13, hane başına kazancı 650 dolardır. Sermaye gelirinin yoğunlaştığı durumda pay %2,5'e, hane başına kazanç 125 dolara düşer. En yüksek gelir grubunun payı sırasıyla %35 ve %69,5 olur. Bunlar bir ülkenin gözlenen dağılımını temsil etmez.
+
+Başlangıçtaki en yüksek/en düşük gelir oranı 15 iken satın alma gücü eşdeğeri oran ilk durumda 14,37'ye iner, ikinci durumda 15,13'e yükselir. Her grubun ortalama kazancının pozitif olması eşitsizliğin azaldığı anlamına gelmez. En alt grupta 20 bin hanenin yılda 6 bin dolar emek geliri kaybetmesi, bu gruptaki ortalama net sonucu ilk durumda 50 dolara, ikinci durumda eksi 475 dolara değiştirir. Grup ortalaması ayrıca kayıp yaşayan kişinin durumunu gizleyebilir.
+
+Tokenizasyon, küçük tutarla yatırım yapılabilmesini kolaylaştırabilir; ancak düşük gelirli hanelere yatırım yapacak kaynağı kendiliğinden sağlamaz. Refahın yayılması için fiyat indiriminin gerçekleşmesi, işgücünün üretkenlikten pay alması, sahipliğin fiilen genişlemesi ve geçiş kayıplarının hesaba katılması gerekir. OECD'nin ücret–üretkenlik çalışması, ILO'nun mesleki maruziyet değerlendirmesi ve Dünya Eşitsizlik Raporu bu mekanizmaların gerekçesinde kullanılmış; bunların tarihleri, kapsamları ve kanıt sınırları korunmuştur.

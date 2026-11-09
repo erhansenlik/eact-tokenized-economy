@@ -33,3 +33,13 @@ for r in s.itertuples():
     rows.append([region+f', $\\eta={r.eta:g}$',r.regime.replace('R2/R5 market clearing','R2/R5 clearing').replace('E1 EACT index','E1 EACT')]+[f'{getattr(r,k):.3f}' for k in ['detrended_vol','price_over_cost','volume_vs_reference','rationing_days']])
 table(BASE/'manuscript'/'common'/'simulation_table.tex','Simulation medians over 1,000 paths. Floating-point equality at clearing is not rationing.',
       ['Index','Regime','Volatility','Price/cost','Volume','Rationing'],rows,label='tab:sim')
+
+s=pd.read_csv(D/'table_welfare.csv')
+b=s[s.scenario=='Broad diffusion'].reset_index();c=s[s.scenario=='Concentrated'].reset_index()
+table(OUT/'welfare_table.tex','Annual purchasing-power-equivalent gain per household (USD), with relative gains in percent. Quintiles have equal populations; all inputs are hypothetical.',
+      ['Quintile','Baseline income','Broad gain','Broad \%','Concentrated gain','Conc. \%'],
+      [[str(i+1),f'{b.iloc[i].baseline_income_USD:,.0f}',f'{b.iloc[i].benefit_per_household_USD:.0f}',f'{b.iloc[i].income_equivalent_gain_pct:.2f}',f'{c.iloc[i].benefit_per_household_USD:.0f}',f'{c.iloc[i].income_equivalent_gain_pct:.2f}'] for i in range(5)])
+s=pd.read_csv(D/'table_service_surplus.csv')
+table(OUT/'surplus_table.tex','AI service surplus changes (USD thousand per year). Capacity rationing allocates service to the highest willingness to pay; external costs are excluded.',
+      ['Capacity','Quantity ratio','Consumer gain','Producer gain','Total gain'],
+      [[r.capacity,f'{r.quantity_ratio:.3f}',f'{r.consumer_gain_USD/1000:.2f}',f'{r.producer_gain_USD/1000:.2f}',f'{r.total_surplus_USD/1000:.2f}'] for r in s.itertuples()])

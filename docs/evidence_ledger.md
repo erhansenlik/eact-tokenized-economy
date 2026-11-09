@@ -32,3 +32,18 @@ The growth experiment uses `s × adoption × cost saving − implementation burd
 The historical panel spans 23 September 2025 through 22 September 2026. Model selection applies the later Arena ranking retrospectively; it is not a contemporaneous selection strategy. Energy intensity is a common distribution, not model-specific measurement. BTC network power is interpolated after 22 March 2026. Some electricity observations are carried forward. PoS allocation is annual per circulating coin; BTC allocation is per newly issued coin. These quantities must not be described as identical embodied-energy measures.
 
 The new integrated paper does not use this inherited panel to establish a causal return to tokenization or to estimate the new demand elasticities. Original literature claims and journal metrics in historical notes have not all been independently re-audited.
+
+## Welfare expansion
+
+| Claim | Archived source / location | Evidential limit |
+|---|---|---|
+| Productivity and median compensation diverged in the OECD sample, 1995–2014 | Schwellnus, Kappeler and Pionnier (2017), abstract and introduction; `oecd2017.pdf` | Historical descriptive decomposition, not an AI effect |
+| Global top 10% wealth share 76%, bottom 50% 2% | World Inequality Report 2022, executive summary; `wir2022.pdf` | Historical global wealth groups, not current national income quintiles |
+| Around a quarter of employment has some GenAI occupational exposure | ILO (2025), key points and global estimates; `ilo2025.pdf` | Exposure is not realized redundancy |
+| Novice/lower-skilled performance improvement approximately 34% | Archived Brynjolfsson et al. 2023 working paper, abstract | Productivity outcome, not wage increase |
+
+The service-surplus example assumes quasi-linear utility, constant-quality demand, marginal costs and efficient rationing. External costs are set to zero. The separate USD 1 billion distribution example assumes all channel weights and household incomes. It is not calibrated to the cited wealth distribution or derived from the venue scenario. Tax transfers are subtracted from capital income before addition to household receipts. Transition losses are additional only when not already included in the net surplus.
+
+## Originality review
+
+The revised prose was written as an original synthesis with attributed empirical claims. A local comparison of normalized 12-word sequences in the main paper (excluding references) against the archived source texts found no exact matches. This limited comparison does not assess all published literature, translations or conceptual similarity, and is not a plagiarism-database certificate.

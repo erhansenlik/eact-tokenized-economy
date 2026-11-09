@@ -22,6 +22,20 @@ class EconomicsTests(unittest.TestCase):
         self.assertAlmostEqual(m.venue(.325,50e9,2,.8,8e6)['profit_USD'],60e6)
         self.assertAlmostEqual(m.venue(.11875,50e9,2,.8,8e6)['revenue_USD'],100e6)
         with self.assertRaises(ValueError): m.venue(0,-1,1,1,0)
+    def test_surplus_and_incidence(self):
+        m=module('07_market_economics.py')
+        for cap in [1,1.2,float('inf')]:
+            r=m.service_surplus(cap)
+            self.assertAlmostEqual(r['consumer_gain_USD']+r['producer_gain_USD'],r['total_surplus_USD'])
+        self.assertAlmostEqual(m.service_surplus(1.2)['producer_gain_USD'],-114000)
+        w=m.welfare()
+        for _,group in w.groupby('scenario'):
+            self.assertAlmostEqual(group.benefit_USD.sum(),1e9,delta=1e-5)
+        self.assertAlmostEqual(w.iloc[0].benefit_per_household_USD,650)
+        self.assertAlmostEqual(w.iloc[5].benefit_per_household_USD,125)
+        self.assertGreater((180000+3475)/(12000+125),15)
+        self.assertLess((180000+1750)/(12000+650),15)
+
     def test_ai_limits(self):
         m=module('07_market_economics.py')
         self.assertAlmostEqual(m.ai_demand(.7,1)[1],1)

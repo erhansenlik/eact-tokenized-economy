@@ -151,5 +151,45 @@
     "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
     "bytes": 6135548,
     "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "imf2024",
+    "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+    "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "wir2022",
+    "title": "World Inequality Report 2022",
+    "publication_date": "2022",
+    "url": "https://wir2022.wid.world/www-site/uploads/2022/01/WorldInequalityReport2022_FullReport.pdf",
+    "access_date": "2026-11-10",
+    "file": "wir2022.pdf",
+    "sha256": "a75f36fdb6e14923ca1b2d4f3d4ac6e0dacf3f7df41d22f7f04b6fa4a3e60667",
+    "bytes": 37280874,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "ilo2025",
+    "title": "Generative AI and jobs: A 2025 update",
+    "publication_date": "2025-05-20",
+    "url": "https://www.ilo.org/sites/default/files/2025-05/Research%20brief_FINAL_15May2025_21.05.25_1.pdf",
+    "access_date": "2026-11-10",
+    "file": "ilo2025.pdf",
+    "sha256": "510cbb3722fb0e089cb0e0a587a5a3eeb4bb2efde95ea6f1ef0cd8522e7db31a",
+    "bytes": 962990,
+    "status": "archived; cited content checked against text"
+  },
+  {
+    "id": "oecd2017",
+    "title": "Decoupling of wages from productivity: Macro-level facts",
+    "publication_date": "2017-01-31",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/01/decoupling-of-wages-from-productivity_c0b89a52/d4764493-en.pdf",
+    "access_date": "2026-11-10",
+    "file": "oecd2017.pdf",
+    "sha256": "d1c12fa0438d48077068a0ed0fa172c7da63e57a9c0281b03f35a88bb55303bc",
+    "bytes": 1314027,
+    "status": "archived; cited content checked against text"
   }
 ]
